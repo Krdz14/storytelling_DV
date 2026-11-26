@@ -1,0 +1,736 @@
+MODELO_ID,MARCA,GRUPO,MODELO,LINEA,TIPO,SEGMENTO,TOTAL_5Y,NACIONAL_5Y,PRIMER_MES,ULTIMO_MES,MESES_CON_VENTA,V2021,V2022,V2023,V2024,V2025,PCT_NACIONAL,COBERTURA
+Acura | ADX,Acura,Acura,ADX,Acura | ADX,Camiones ligeros,SUV's,169,169,2025-03-01,2025-12-01,10.0,0.0,0.0,0.0,0.0,169.0,1.0,Entra después de 2021
+Acura | ILX,Acura,Acura,ILX,Acura | ILX,Automóviles,De Lujo,5,0,2021-01-01,2021-05-01,3.0,5.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Acura | INTEGRA,Acura,Acura,INTEGRA,Acura | INTEGRA,Automóviles,De Lujo,453,0,2022-07-01,2025-12-01,40.0,0.0,76.0,131.0,162.0,84.0,0.0,Entra después de 2021
+Acura | Mdx,Acura,Acura,Mdx,Acura | Mdx,Camiones ligeros,SUV's,1591,0,2021-01-01,2025-12-01,58.0,278.0,345.0,444.0,306.0,218.0,0.0,Completa (vende ene-21 y dic-25)
+Acura | NSX,Acura,Acura,NSX,Acura | NSX,Automóviles,Deportivos,1,0,2022-03-01,2022-03-01,1.0,0.0,1.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Acura | Rdx,Acura,Acura,Rdx,Acura | Rdx,Camiones ligeros,SUV's,2233,0,2021-01-01,2025-12-01,57.0,624.0,395.0,481.0,495.0,238.0,0.0,Completa (vende ene-21 y dic-25)
+Acura | TLX,Acura,Acura,TLX,Acura | TLX,Automóviles,De Lujo,246,0,2021-01-01,2025-11-01,55.0,64.0,48.0,64.0,38.0,32.0,0.0,Presente 2021 y 2025 (meses parciales)
+Alfa Romeo | 4C,Alfa Romeo,Stellantis,4C,Alfa Romeo | 4C,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Alfa Romeo | Alfa Romeo Giulietta Progression Manual,Alfa Romeo,Stellantis,Alfa Romeo Giulietta Progression Manual,Alfa Romeo | Alfa Romeo Giulietta Progression Manual,Automóviles,Deportivos,70,0,2021-01-01,2021-11-01,11.0,70.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Alfa Romeo | Alfa Romeo Mito Quadrifoglio Verde Manual,Alfa Romeo,Stellantis,Alfa Romeo Mito Quadrifoglio Verde Manual,Alfa Romeo | Alfa Romeo Mito Quadrifoglio Verde Manual,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Alfa Romeo | Giulia,Alfa Romeo,Stellantis,Giulia,Alfa Romeo | Giulia,Automóviles,De Lujo,227,0,2021-01-01,2025-12-01,57.0,33.0,38.0,47.0,57.0,52.0,0.0,Completa (vende ene-21 y dic-25)
+Alfa Romeo | Stelvio,Alfa Romeo,Stellantis,Stelvio,Alfa Romeo | Stelvio,Automóviles,De Lujo,306,0,2021-01-01,2025-12-01,59.0,39.0,71.0,61.0,70.0,65.0,0.0,Completa (vende ene-21 y dic-25)
+Alfa Romeo | TONALE,Alfa Romeo,Stellantis,TONALE,Alfa Romeo | TONALE,Camiones ligeros,SUV's,778,0,2023-04-01,2025-12-01,33.0,0.0,0.0,263.0,321.0,194.0,0.0,Entra después de 2021
+Audi | A1,Audi,Audi,A1,Audi | A1,Automóviles,De Lujo,5071,0,2021-01-01,2025-12-01,60.0,1406.0,771.0,1342.0,893.0,659.0,0.0,Completa (vende ene-21 y dic-25)
+Audi | A3,Audi,Audi,A3,Audi | A3,Automóviles,De Lujo,8039,0,2021-01-01,2025-12-01,55.0,62.0,1885.0,2496.0,1651.0,1945.0,0.0,Completa (vende ene-21 y dic-25)
+Audi | A3 Cabrio,Audi,Audi,A3 Cabrio,Audi | A3 Cabrio,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Audi | A4,Audi,Audi,A4,Audi | A4,Automóviles,De Lujo,1826,0,2021-01-01,2025-12-01,60.0,682.0,352.0,410.0,315.0,67.0,0.0,Completa (vende ene-21 y dic-25)
+Audi | A5,Audi,Audi,A5,Audi | A5,Automóviles,De Lujo,228,0,2025-07-01,2025-09-01,2.0,0.0,0.0,0.0,0.0,228.0,0.0,Entra después de 2021
+Audi | A5 Coupe,Audi,Audi,A5 Coupe,Audi | A5 Coupe,Automóviles,De Lujo,841,0,2021-01-01,2025-10-01,58.0,222.0,159.0,248.0,159.0,53.0,0.0,Presente 2021 y 2025 (meses parciales)
+Audi | A5 Sportback,Audi,Audi,A5 Sportback,Audi | A5 Sportback,Automóviles,Deportivos,2520,0,2021-01-01,2025-12-01,60.0,488.0,404.0,539.0,536.0,553.0,0.0,Completa (vende ene-21 y dic-25)
+Audi | A6,Audi,Audi,A6,Audi | A6,Automóviles,De Lujo,511,0,2021-01-01,2025-12-01,58.0,94.0,80.0,85.0,108.0,144.0,0.0,Completa (vende ene-21 y dic-25)
+Audi | A7,Audi,Audi,A7,Audi | A7,Automóviles,De Lujo,423,0,2021-01-01,2025-10-01,56.0,93.0,87.0,109.0,95.0,39.0,0.0,Presente 2021 y 2025 (meses parciales)
+Audi | A8,Audi,Audi,A8,Audi | A8,Automóviles,De Lujo,47,0,2021-02-01,2025-10-01,30.0,9.0,9.0,11.0,12.0,6.0,0.0,Presente 2021 y 2025 (meses parciales)
+Audi | Q 3,Audi,Audi,Q 3,Audi | Q 3,Camiones ligeros,SUV's,5220,0,2021-01-01,2025-12-01,60.0,1068.0,1167.0,895.0,1304.0,786.0,0.0,Completa (vende ene-21 y dic-25)
+Audi | Q2,Audi,Audi,Q2,Audi | Q2,Automóviles,De Lujo,5495,0,2021-01-01,2025-12-01,60.0,1615.0,846.0,1652.0,791.0,591.0,0.0,Completa (vende ene-21 y dic-25)
+Audi | Q3 SB,Audi,Audi,Q3 SB,Audi | Q3 SB,Camiones ligeros,SUV's,6582,0,2021-01-01,2025-12-01,60.0,884.0,1493.0,1237.0,1794.0,1174.0,0.0,Completa (vende ene-21 y dic-25)
+Audi | Q5,Audi,Audi,Q5,Audi | Q5,Camiones ligeros,SUV's,10505,10505,2021-01-01,2025-12-01,60.0,1896.0,1626.0,2926.0,2156.0,1901.0,1.0,Completa (vende ene-21 y dic-25)
+Audi | Q6 etron,Audi,Audi,Q6 etron,Audi | Q6 etron,Automóviles,De Lujo,151,0,2025-03-01,2025-12-01,10.0,0.0,0.0,0.0,0.0,151.0,0.0,Entra después de 2021
+Audi | Q7,Audi,Audi,Q7,Audi | Q7,Camiones ligeros,SUV's,1628,0,2021-01-01,2025-12-01,59.0,310.0,321.0,350.0,205.0,442.0,0.0,Completa (vende ene-21 y dic-25)
+Audi | Q8,Audi,Audi,Q8,Audi | Q8,Camiones ligeros,SUV's,2236,0,2021-01-01,2025-12-01,60.0,378.0,473.0,541.0,365.0,479.0,0.0,Completa (vende ene-21 y dic-25)
+Audi | R8,Audi,Audi,R8,Audi | R8,Automóviles,De Lujo,172,0,2021-01-01,2025-03-01,39.0,51.0,38.0,67.0,15.0,1.0,0.0,Presente 2021 y 2025 (meses parciales)
+Audi | TT Coupe,Audi,Audi,TT Coupe,Audi | TT Coupe,Automóviles,De Lujo,215,0,2021-01-01,2023-12-01,34.0,88.0,53.0,74.0,0.0,0.0,0.0,Sale antes de 2025
+Audi | e-tron,Audi,Audi,e-tron,Audi | e-tron,Camiones ligeros,SUV's,430,0,2021-01-01,2025-09-01,51.0,70.0,120.0,127.0,100.0,13.0,0.0,Presente 2021 y 2025 (meses parciales)
+Auteco | D2S 150,Auteco,Auteco,D2S 150,Auteco | D2S 150,Automóviles,Subcompactos,6,0,2024-04-01,2025-04-01,2.0,0.0,0.0,0.0,1.0,5.0,0.0,Entra después de 2021
+Auteco | D2S 250,Auteco,Auteco,D2S 250,Auteco | D2S 250,Automóviles,Subcompactos,5,0,2024-03-01,2025-02-01,3.0,0.0,0.0,0.0,3.0,2.0,0.0,Entra después de 2021
+Auteco | E-TRUCK B2.0T,Auteco,Auteco,E-TRUCK B2.0T,Auteco | E-TRUCK B2.0T,Camiones ligeros,Pick Ups,4,0,2024-10-01,2025-08-01,3.0,0.0,0.0,0.0,2.0,2.0,0.0,Entra después de 2021
+Auteco | E-VAN S1.0T PRO,Auteco,Auteco,E-VAN S1.0T PRO,Auteco | E-VAN S1.0T PRO,Camiones ligeros,Minivans,16,0,2024-07-01,2025-08-01,6.0,0.0,0.0,0.0,1.0,15.0,0.0,Entra después de 2021
+Auteco | RICH 6 EV,Auteco,Auteco,RICH 6 EV,Auteco | RICH 6 EV,Camiones ligeros,Pick Ups,13,0,2025-02-01,2025-12-01,6.0,0.0,0.0,0.0,0.0,13.0,0.0,Entra después de 2021
+BMW | Serie 1 Hatch,BMW,BMW,Serie 1 Hatch,BMW | Serie 1 Hatch,Automóviles,De Lujo,2470,0,2021-01-01,2025-12-01,60.0,547.0,385.0,338.0,444.0,756.0,0.0,Completa (vende ene-21 y dic-25)
+BMW | Serie 1 Sedán,BMW,BMW,Serie 1 Sedán,BMW | Serie 1 Sedán,Automóviles,De Lujo,165,0,2021-01-01,2021-12-01,11.0,165.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+BMW | Serie 2,BMW,BMW,Serie 2,BMW | Serie 2,Automóviles,De Lujo,4907,3175,2021-01-01,2025-12-01,60.0,626.0,683.0,1135.0,1033.0,1430.0,0.647,Completa (vende ene-21 y dic-25)
+BMW | Serie 3,BMW,BMW,Serie 3,BMW | Serie 3,Automóviles,De Lujo,6581,6325,2021-01-01,2025-12-01,60.0,1373.0,1204.0,1828.0,1408.0,768.0,0.9611,Completa (vende ene-21 y dic-25)
+BMW | Serie 4,BMW,BMW,Serie 4,BMW | Serie 4,Automóviles,De Lujo,3917,0,2021-01-01,2025-12-01,60.0,621.0,858.0,895.0,838.0,705.0,0.0,Completa (vende ene-21 y dic-25)
+BMW | Serie 5,BMW,BMW,Serie 5,BMW | Serie 5,Automóviles,De Lujo,591,0,2021-01-01,2025-12-01,58.0,137.0,112.0,34.0,144.0,164.0,0.0,Completa (vende ene-21 y dic-25)
+BMW | Serie 6,BMW,BMW,Serie 6,BMW | Serie 6,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+BMW | Serie 7,BMW,BMW,Serie 7,BMW | Serie 7,Automóviles,De Lujo,155,0,2021-01-01,2025-12-01,48.0,11.0,11.0,35.0,50.0,48.0,0.0,Completa (vende ene-21 y dic-25)
+BMW | Serie 8,BMW,BMW,Serie 8,BMW | Serie 8,Automóviles,De Lujo,68,0,2021-01-01,2025-12-01,38.0,24.0,17.0,9.0,8.0,10.0,0.0,Completa (vende ene-21 y dic-25)
+BMW | X1,BMW,BMW,X1,BMW | X1,Camiones ligeros,SUV's,10886,0,2021-01-01,2025-12-01,60.0,2248.0,1668.0,2385.0,2379.0,2206.0,0.0,Completa (vende ene-21 y dic-25)
+BMW | X2,BMW,BMW,X2,BMW | X2,Camiones ligeros,SUV's,3871,0,2021-01-01,2025-12-01,60.0,992.0,514.0,299.0,953.0,1113.0,0.0,Completa (vende ene-21 y dic-25)
+BMW | X3,BMW,BMW,X3,BMW | X3,Camiones ligeros,SUV's,10049,0,2021-01-01,2025-12-01,60.0,2361.0,1975.0,1305.0,1893.0,2515.0,0.0,Completa (vende ene-21 y dic-25)
+BMW | X4,BMW,BMW,X4,BMW | X4,Camiones ligeros,SUV's,6666,0,2021-01-01,2025-12-01,60.0,1495.0,1306.0,1582.0,1417.0,866.0,0.0,Completa (vende ene-21 y dic-25)
+BMW | X5,BMW,BMW,X5,BMW | X5,Camiones ligeros,SUV's,7975,0,2021-01-01,2025-12-01,59.0,1310.0,1845.0,1825.0,1412.0,1583.0,0.0,Completa (vende ene-21 y dic-25)
+BMW | X6,BMW,BMW,X6,BMW | X6,Camiones ligeros,SUV's,4918,0,2021-01-01,2025-12-01,60.0,596.0,885.0,1209.0,939.0,1289.0,0.0,Completa (vende ene-21 y dic-25)
+BMW | X7,BMW,BMW,X7,BMW | X7,Camiones ligeros,SUV's,1354,0,2021-01-01,2025-12-01,58.0,159.0,194.0,314.0,284.0,403.0,0.0,Completa (vende ene-21 y dic-25)
+BMW | XM,BMW,BMW,XM,BMW | XM,Automóviles,De Lujo,155,0,2023-04-01,2025-12-01,32.0,0.0,0.0,56.0,37.0,62.0,0.0,Entra después de 2021
+BMW | Z4,BMW,BMW,Z4,BMW | Z4,Automóviles,De Lujo,564,0,2021-01-01,2025-12-01,60.0,178.0,145.0,60.0,64.0,117.0,0.0,Completa (vende ene-21 y dic-25)
+BMW | i3,BMW,BMW,i3,BMW | i3,Automóviles,De Lujo,33,0,2021-01-01,2023-10-01,17.0,27.0,5.0,1.0,0.0,0.0,0.0,Sale antes de 2025
+BMW | i4,BMW,BMW,i4,BMW | i4,Automóviles,De Lujo,361,0,2022-04-01,2025-12-01,45.0,0.0,46.0,85.0,98.0,132.0,0.0,Entra después de 2021
+BMW | i5,BMW,BMW,i5,BMW | i5,Automóviles,De Lujo,215,0,2023-11-01,2025-12-01,25.0,0.0,0.0,20.0,95.0,100.0,0.0,Entra después de 2021
+BMW | i7,BMW,BMW,i7,BMW | i7,Automóviles,De Lujo,34,0,2023-09-01,2025-12-01,17.0,0.0,0.0,3.0,6.0,25.0,0.0,Entra después de 2021
+BMW | i8,BMW,BMW,i8,BMW | i8,Automóviles,Deportivos,3,0,2021-01-01,2022-10-01,3.0,2.0,1.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+BMW | iX,BMW,BMW,iX,BMW | iX,Camiones ligeros,SUV's,954,0,2021-12-01,2025-12-01,49.0,3.0,192.0,346.0,240.0,173.0,0.0,Presente 2021 y 2025 (meses parciales)
+BMW | iX1,BMW,BMW,iX1,BMW | iX1,Automóviles,De Lujo,447,0,2023-04-01,2025-12-01,33.0,0.0,0.0,91.0,84.0,272.0,0.0,Entra después de 2021
+BMW | iX2,BMW,BMW,iX2,BMW | iX2,Camiones ligeros,SUV's,403,0,2024-02-01,2025-12-01,22.0,0.0,0.0,0.0,138.0,265.0,0.0,Entra después de 2021
+BMW | iX3,BMW,BMW,iX3,BMW | iX3,Camiones ligeros,SUV's,545,0,2021-09-01,2025-12-01,51.0,20.0,238.0,136.0,108.0,43.0,0.0,Presente 2021 y 2025 (meses parciales)
+Bentley | Bentayga,Bentley,Bentley,Bentayga,Bentley | Bentayga,Automóviles,De Lujo,34,0,2021-05-01,2025-09-01,23.0,10.0,9.0,9.0,2.0,4.0,0.0,Presente 2021 y 2025 (meses parciales)
+Bentley | Continental,Bentley,Bentley,Continental,Bentley | Continental,Automóviles,De Lujo,32,0,2021-08-01,2025-11-01,24.0,4.0,4.0,8.0,7.0,9.0,0.0,Presente 2021 y 2025 (meses parciales)
+Bentley | Flying Spur,Bentley,Bentley,Flying Spur,Bentley | Flying Spur,Automóviles,De Lujo,16,0,2021-01-01,2025-08-01,14.0,5.0,3.0,3.0,4.0,1.0,0.0,Presente 2021 y 2025 (meses parciales)
+Bentley | Mulsanne,Bentley,Bentley,Mulsanne,Bentley | Mulsanne,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Changan | ALSVIN,Changan,Changan,ALSVIN,Changan | ALSVIN,Automóviles,Subcompactos,3683,0,2025-01-01,2025-12-01,12.0,0.0,0.0,0.0,0.0,3683.0,0.0,Entra después de 2021
+Changan | CS35 PLUS,Changan,Changan,CS35 PLUS,Changan | CS35 PLUS,Camiones ligeros,SUV's,2960,0,2025-01-01,2025-12-01,12.0,0.0,0.0,0.0,0.0,2960.0,0.0,Entra después de 2021
+Changan | CS55 PLUS,Changan,Changan,CS55 PLUS,Changan | CS55 PLUS,Camiones ligeros,SUV's,1961,0,2025-01-01,2025-12-01,12.0,0.0,0.0,0.0,0.0,1961.0,0.0,Entra después de 2021
+Changan | CS55 Plus IDD,Changan,Changan,CS55 Plus IDD,Changan | CS55 Plus IDD,Camiones ligeros,SUV's,1085,0,2025-05-01,2025-12-01,8.0,0.0,0.0,0.0,0.0,1085.0,0.0,Entra después de 2021
+Changan | CS75,Changan,Changan,CS75,Changan | CS75,Camiones ligeros,SUV's,695,0,2025-05-01,2025-12-01,8.0,0.0,0.0,0.0,0.0,695.0,0.0,Entra después de 2021
+Changan | CS95,Changan,Changan,CS95,Changan | CS95,Camiones ligeros,SUV's,120,0,2025-05-01,2025-12-01,8.0,0.0,0.0,0.0,0.0,120.0,0.0,Entra después de 2021
+Changan | DEEPAL S07 BEV,Changan,Changan,DEEPAL S07 BEV,Changan | DEEPAL S07 BEV,Camiones ligeros,SUV's,121,0,2025-01-01,2025-12-01,12.0,0.0,0.0,0.0,0.0,121.0,0.0,Entra después de 2021
+Changan | DEEPAL S07 REEV,Changan,Changan,DEEPAL S07 REEV,Changan | DEEPAL S07 REEV,Camiones ligeros,SUV's,543,0,2025-02-01,2025-12-01,11.0,0.0,0.0,0.0,0.0,543.0,0.0,Entra después de 2021
+Changan | Eado Plus,Changan,Changan,Eado Plus,Changan | Eado Plus,Automóviles,Compactos,972,0,2025-05-01,2025-12-01,8.0,0.0,0.0,0.0,0.0,972.0,0.0,Entra después de 2021
+Changan | Eado Plus IDD,Changan,Changan,Eado Plus IDD,Changan | Eado Plus IDD,Automóviles,Compactos,830,0,2025-05-01,2025-12-01,8.0,0.0,0.0,0.0,0.0,830.0,0.0,Entra después de 2021
+Changan | HONOR S,Changan,Changan,HONOR S,Changan | HONOR S,Camiones ligeros,Minivans,2064,0,2025-01-01,2025-12-01,12.0,0.0,0.0,0.0,0.0,2064.0,0.0,Entra después de 2021
+Changan | HUNTER CHASIS,Changan,Changan,HUNTER CHASIS,Changan | HUNTER CHASIS,Camiones ligeros,Pick Ups,260,0,2025-01-01,2025-12-01,12.0,0.0,0.0,0.0,0.0,260.0,0.0,Entra después de 2021
+Changan | HUNTER PLUS,Changan,Changan,HUNTER PLUS,Changan | HUNTER PLUS,Camiones ligeros,Pick Ups,1220,0,2025-01-01,2025-12-01,12.0,0.0,0.0,0.0,0.0,1220.0,0.0,Entra después de 2021
+Changan | HUNTER WORK,Changan,Changan,HUNTER WORK,Changan | HUNTER WORK,Camiones ligeros,Pick Ups,116,0,2025-01-01,2025-12-01,12.0,0.0,0.0,0.0,0.0,116.0,0.0,Entra después de 2021
+Changan | NEW STAR TRUCK,Changan,Changan,NEW STAR TRUCK,Changan | NEW STAR TRUCK,Camiones ligeros,Pick Ups,2141,0,2025-01-01,2025-12-01,12.0,0.0,0.0,0.0,0.0,2141.0,0.0,Entra después de 2021
+Changan | UNI-K,Changan,Changan,UNI-K,Changan | UNI-K,Camiones ligeros,SUV's,537,0,2025-01-01,2025-12-01,12.0,0.0,0.0,0.0,0.0,537.0,0.0,Entra después de 2021
+Chirey | Arrizo 8,Chirey,Chery,Arrizo 8,Chirey | Arrizo 8,Automóviles,De Lujo,649,0,2024-01-01,2025-03-01,15.0,0.0,0.0,0.0,503.0,146.0,0.0,Entra después de 2021
+Chirey | Tiggo 2,Chirey,Chery,Tiggo 2,Chirey | Tiggo 2,Camiones ligeros,SUV's,15513,0,2023-05-01,2025-03-01,23.0,0.0,0.0,4975.0,8938.0,1600.0,0.0,Entra después de 2021
+Chirey | Tiggo 4,Chirey,Chery,Tiggo 4,Chirey | Tiggo 4,Camiones ligeros,SUV's,16383,0,2022-10-01,2025-03-01,30.0,0.0,1179.0,9214.0,5299.0,691.0,0.0,Entra después de 2021
+Chirey | Tiggo 7,Chirey,Chery,Tiggo 7,Chirey | Tiggo 7,Camiones ligeros,SUV's,18592,0,2022-07-01,2025-03-01,33.0,0.0,4883.0,9230.0,3884.0,595.0,0.0,Entra después de 2021
+Chirey | Tiggo 7 Pro e+,Chirey,Chery,Tiggo 7 Pro e+,Chirey | Tiggo 7 Pro e+,Camiones ligeros,SUV's,400,0,2024-03-01,2025-03-01,13.0,0.0,0.0,0.0,296.0,104.0,0.0,Entra después de 2021
+Chirey | Tiggo 8,Chirey,Chery,Tiggo 8,Chirey | Tiggo 8,Camiones ligeros,SUV's,7070,0,2022-07-01,2025-03-01,33.0,0.0,1607.0,3736.0,1281.0,446.0,0.0,Entra después de 2021
+Chirey | Tiggo 8 Pro e+,Chirey,Chery,Tiggo 8 Pro e+,Chirey | Tiggo 8 Pro e+,Camiones ligeros,SUV's,301,0,2024-02-01,2025-03-01,14.0,0.0,0.0,0.0,241.0,60.0,0.0,Entra después de 2021
+Chrysler | Attitude,Chrysler,Stellantis,Attitude,Chrysler | Attitude,Automóviles,Subcompactos,28783,0,2021-01-01,2025-09-01,57.0,7046.0,7092.0,8644.0,5826.0,175.0,0.0,Presente 2021 y 2025 (meses parciales)
+Chrysler | CHRYSLER 300C,Chrysler,Stellantis,CHRYSLER 300C,Chrysler | CHRYSLER 300C,Automóviles,De Lujo,12,0,2021-03-01,2021-08-01,6.0,12.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Chrysler | Challenger,Chrysler,Stellantis,Challenger,Chrysler | Challenger,Automóviles,Deportivos,824,0,2021-01-01,2025-06-01,50.0,255.0,255.0,214.0,97.0,3.0,0.0,Presente 2021 y 2025 (meses parciales)
+Chrysler | Charger,Chrysler,Stellantis,Charger,Chrysler | Charger,Automóviles,De Lujo,7062,0,2021-01-01,2025-12-01,57.0,2306.0,1117.0,2892.0,632.0,115.0,0.0,Completa (vende ene-21 y dic-25)
+Chrysler | Cherokee,Chrysler,Stellantis,Cherokee,Chrysler | Cherokee,Camiones ligeros,SUV's,12,0,2021-01-01,2021-07-01,5.0,12.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Chrysler | Chrysler 200,Chrysler,Stellantis,Chrysler 200,Chrysler | Chrysler 200,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Chrysler | Chrysler 300,Chrysler,Stellantis,Chrysler 300,Chrysler | Chrysler 300,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Chrysler | Chrysler Pacifica,Chrysler,Stellantis,Chrysler Pacifica,Chrysler | Chrysler Pacifica,Camiones ligeros,Minivans,754,0,2021-01-01,2023-09-01,32.0,266.0,284.0,204.0,0.0,0.0,0.0,Sale antes de 2025
+Chrysler | Commander,Chrysler,Stellantis,Commander,Chrysler | Commander,Camiones ligeros,SUV's,2757,0,2024-10-01,2025-12-01,15.0,0.0,0.0,0.0,522.0,2235.0,0.0,Entra después de 2021
+Chrysler | Crew Cab,Chrysler,Stellantis,Crew Cab,Chrysler | Crew Cab,Camiones ligeros,Pick Ups,38125,38125,2021-01-01,2025-12-01,60.0,8704.0,11217.0,11922.0,3405.0,2877.0,1.0,Completa (vende ene-21 y dic-25)
+Chrysler | Dodge Neon,Chrysler,Stellantis,Dodge Neon,Chrysler | Dodge Neon,Automóviles,Compactos,70,0,2021-01-01,2021-12-01,12.0,70.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Chrysler | Durango,Chrysler,Stellantis,Durango,Chrysler | Durango,Camiones ligeros,SUV's,3099,0,2021-01-01,2025-12-01,59.0,607.0,836.0,790.0,456.0,410.0,0.0,Completa (vende ene-21 y dic-25)
+Chrysler | Grand Caravan,Chrysler,Stellantis,Grand Caravan,Chrysler | Grand Caravan,Camiones ligeros,Minivans,21,0,2021-01-01,2021-08-01,5.0,21.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Chrysler | Grand Cherokee,Chrysler,Stellantis,Grand Cherokee,Chrysler | Grand Cherokee,Camiones ligeros,SUV's,12931,0,2021-01-01,2025-12-01,60.0,1817.0,2722.0,2962.0,3222.0,2208.0,0.0,Completa (vende ene-21 y dic-25)
+Chrysler | JT,Chrysler,Stellantis,JT,Chrysler | JT,Camiones ligeros,Pick Ups,8433,0,2021-01-01,2025-12-01,60.0,1383.0,1785.0,1820.0,2006.0,1439.0,0.0,Completa (vende ene-21 y dic-25)
+Chrysler | Jeep Compass,Chrysler,Stellantis,Jeep Compass,Chrysler | Jeep Compass,Camiones ligeros,SUV's,17412,7791,2021-01-01,2025-12-01,60.0,1172.0,3208.0,4147.0,5342.0,3543.0,0.4475,Completa (vende ene-21 y dic-25)
+Chrysler | Journey,Chrysler,Stellantis,Journey,Chrysler | Journey,Camiones ligeros,SUV's,31802,1440,2021-09-01,2025-12-01,52.0,2209.0,9119.0,8191.0,6248.0,6035.0,0.0453,Presente 2021 y 2025 (meses parciales)
+Chrysler | Nuevo Attitude,Chrysler,Stellantis,Nuevo Attitude,Chrysler | Nuevo Attitude,Automóviles,Compactos,9799,0,2024-08-01,2025-12-01,17.0,0.0,0.0,0.0,2672.0,7127.0,0.0,Entra después de 2021
+Chrysler | Patriot,Chrysler,Stellantis,Patriot,Chrysler | Patriot,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Chrysler | Promaster,Chrysler,Stellantis,Promaster,Chrysler | Promaster,Camiones ligeros,SUV's,3373,3373,2021-01-01,2025-12-01,59.0,659.0,624.0,647.0,1185.0,258.0,1.0,Completa (vende ene-21 y dic-25)
+Chrysler | Promaster Rapid,Chrysler,Stellantis,Promaster Rapid,Chrysler | Promaster Rapid,Camiones ligeros,Pick Ups,10753,0,2021-01-01,2024-11-01,43.0,3647.0,1477.0,3962.0,1667.0,0.0,0.0,Sale antes de 2025
+Chrysler | RAM 1200,Chrysler,Stellantis,RAM 1200,Chrysler | RAM 1200,Camiones ligeros,Pick Ups,19049,19049,2024-05-01,2025-12-01,20.0,0.0,0.0,0.0,5850.0,13199.0,1.0,Entra después de 2021
+Chrysler | RAM 1500,Chrysler,Stellantis,RAM 1500,Chrysler | RAM 1500,Camiones ligeros,Pick Ups,701,701,2021-01-01,2022-10-01,19.0,621.0,80.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+Chrysler | RAM 2500,Chrysler,Stellantis,RAM 2500,Chrysler | RAM 2500,Camiones ligeros,Pick Ups,7,7,2021-01-01,2022-07-01,3.0,3.0,4.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+Chrysler | RAM 4000,Chrysler,Stellantis,RAM 4000,Chrysler | RAM 4000,Camiones ligeros,Pick Ups,15774,15774,2021-01-01,2025-12-01,60.0,3642.0,3057.0,3685.0,3729.0,1661.0,1.0,Completa (vende ene-21 y dic-25)
+Chrysler | RAM 4000 Diesel,Chrysler,Stellantis,RAM 4000 Diesel,Chrysler | RAM 4000 Diesel,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Chrysler | RAM 700,Chrysler,Stellantis,RAM 700,Chrysler | RAM 700,Camiones ligeros,Pick Ups,56187,0,2021-01-01,2025-12-01,60.0,5051.0,8087.0,13942.0,11758.0,17349.0,0.0,Completa (vende ene-21 y dic-25)
+Chrysler | RAM DS,Chrysler,Stellantis,RAM DS,Chrysler | RAM DS,Camiones ligeros,Pick Ups,3043,0,2024-06-01,2025-12-01,19.0,0.0,0.0,0.0,1144.0,1899.0,0.0,Entra después de 2021
+Chrysler | Renegade,Chrysler,Stellantis,Renegade,Chrysler | Renegade,Camiones ligeros,SUV's,19657,0,2021-01-01,2025-12-01,60.0,3376.0,3559.0,4379.0,5097.0,3246.0,0.0,Completa (vende ene-21 y dic-25)
+Chrysler | Viper,Chrysler,Stellantis,Viper,Chrysler | Viper,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Chrysler | Vision,Chrysler,Stellantis,Vision,Chrysler | Vision,Automóviles,Subcompactos,1,0,2021-04-01,2021-04-01,1.0,1.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Chrysler | Voyager Town&Country LTD,Chrysler,Stellantis,Voyager Town&Country LTD,Chrysler | Voyager Town&Country LTD,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Chrysler | Voyager Town&Country LX,Chrysler,Stellantis,Voyager Town&Country LX,Chrysler | Voyager Town&Country LX,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Chrysler | Wagoneer,Chrysler,Stellantis,Wagoneer,Chrysler | Wagoneer,Camiones ligeros,SUV's,1062,0,2021-10-01,2025-12-01,51.0,102.0,230.0,225.0,311.0,194.0,0.0,Presente 2021 y 2025 (meses parciales)
+Chrysler | Wrangler,Chrysler,Stellantis,Wrangler,Chrysler | Wrangler,Camiones ligeros,SUV's,16722,0,2021-01-01,2025-12-01,60.0,4182.0,3897.0,2750.0,2954.0,2939.0,0.0,Completa (vende ene-21 y dic-25)
+Fiat | 124 Spider,Fiat,Stellantis,124 Spider,Fiat | 124 Spider,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Fiat | 500L,Fiat,Stellantis,500L,Fiat | 500L,Automóviles,Compactos,4,0,2021-01-01,2021-03-01,3.0,4.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Fiat | 500X,Fiat,Stellantis,500X,Fiat | 500X,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Fiat | Argo,Fiat,Stellantis,Argo,Fiat | Argo,Automóviles,Subcompactos,9333,0,2021-01-01,2025-12-01,60.0,2516.0,1983.0,1848.0,2073.0,913.0,0.0,Completa (vende ene-21 y dic-25)
+Fiat | Ducato,Fiat,Stellantis,Ducato,Fiat | Ducato,Camiones ligeros,Pick Ups,3102,0,2021-01-01,2025-08-01,47.0,805.0,1285.0,582.0,427.0,3.0,0.0,Presente 2021 y 2025 (meses parciales)
+Fiat | FASTBACK,Fiat,Stellantis,FASTBACK,Fiat | FASTBACK,Camiones ligeros,SUV's,4728,0,2023-04-01,2025-12-01,33.0,0.0,0.0,1621.0,2139.0,968.0,0.0,Entra después de 2021
+Fiat | Fiat 500,Fiat,Stellantis,Fiat 500,Fiat | Fiat 500,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Fiat | Mobi,Fiat,Stellantis,Mobi,Fiat | Mobi,Automóviles,Subcompactos,10498,0,2021-01-01,2025-08-01,55.0,3441.0,1605.0,2601.0,2285.0,566.0,0.0,Presente 2021 y 2025 (meses parciales)
+Fiat | Nuevo Palio,Fiat,Stellantis,Nuevo Palio,Fiat | Nuevo Palio,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Fiat | Palio Adventure,Fiat,Stellantis,Palio Adventure,Fiat | Palio Adventure,Automóviles,Subcompactos,7,0,2021-01-01,2021-03-01,3.0,7.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Fiat | Pulse,Fiat,Stellantis,Pulse,Fiat | Pulse,Camiones ligeros,SUV's,14020,0,2022-05-01,2025-12-01,44.0,0.0,2575.0,5163.0,3459.0,2823.0,0.0,Entra después de 2021
+Fiat | Uno,Fiat,Stellantis,Uno,Fiat | Uno,Automóviles,Subcompactos,477,0,2021-01-01,2021-10-01,10.0,477.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Ford Motor | Bronco,Ford Motor,Ford Motor,Bronco,Ford Motor | Bronco,Camiones ligeros,SUV's,6027,0,2021-05-01,2025-12-01,53.0,739.0,1682.0,1463.0,1159.0,984.0,0.0,Presente 2021 y 2025 (meses parciales)
+Ford Motor | Bronco Sport,Ford Motor,Ford Motor,Bronco Sport,Ford Motor | Bronco Sport,Camiones ligeros,SUV's,15754,15754,2021-01-01,2025-12-01,60.0,4193.0,3443.0,3329.0,2539.0,2250.0,1.0,Completa (vende ene-21 y dic-25)
+Ford Motor | E-Transit,Ford Motor,Ford Motor,E-Transit,Ford Motor | E-Transit,Camiones ligeros,Pick Ups,2625,0,2022-02-01,2025-12-01,39.0,0.0,333.0,958.0,923.0,411.0,0.0,Entra después de 2021
+Ford Motor | Ecosport,Ford Motor,Ford Motor,Ecosport,Ford Motor | Ecosport,Camiones ligeros,SUV's,2498,0,2021-01-01,2022-02-01,14.0,2217.0,281.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Ford Motor | Edge,Ford Motor,Ford Motor,Edge,Ford Motor | Edge,Camiones ligeros,SUV's,1569,0,2021-01-01,2025-12-01,51.0,261.0,449.0,295.0,199.0,365.0,0.0,Completa (vende ene-21 y dic-25)
+Ford Motor | Escape,Ford Motor,Ford Motor,Escape,Ford Motor | Escape,Camiones ligeros,SUV's,2343,0,2021-01-01,2025-05-01,17.0,310.0,0.0,203.0,1262.0,568.0,0.0,Presente 2021 y 2025 (meses parciales)
+Ford Motor | Escape HEV,Ford Motor,Ford Motor,Escape HEV,Ford Motor | Escape HEV,Camiones ligeros,SUV's,9286,0,2021-01-01,2025-12-01,51.0,1145.0,3126.0,2015.0,1482.0,1518.0,0.0,Completa (vende ene-21 y dic-25)
+Ford Motor | Expedition,Ford Motor,Ford Motor,Expedition,Ford Motor | Expedition,Camiones ligeros,Minivans,3363,0,2021-01-01,2025-12-01,60.0,462.0,751.0,741.0,546.0,863.0,0.0,Completa (vende ene-21 y dic-25)
+Ford Motor | Explorer,Ford Motor,Ford Motor,Explorer,Ford Motor | Explorer,Camiones ligeros,SUV's,9185,0,2021-01-01,2025-12-01,60.0,1192.0,1519.0,1052.0,2047.0,3375.0,0.0,Completa (vende ene-21 y dic-25)
+Ford Motor | F 250 Super Duty,Ford Motor,Ford Motor,F 250 Super Duty,Ford Motor | F 250 Super Duty,Camiones ligeros,Pick Ups,5380,0,2021-01-01,2025-12-01,59.0,953.0,1584.0,1157.0,910.0,776.0,0.0,Completa (vende ene-21 y dic-25)
+Ford Motor | F-350,Ford Motor,Ford Motor,F-350,Ford Motor | F-350,Camiones ligeros,Pick Ups,10707,0,2021-01-01,2025-12-01,56.0,2201.0,2571.0,1393.0,2046.0,2496.0,0.0,Completa (vende ene-21 y dic-25)
+Ford Motor | F-450,Ford Motor,Ford Motor,F-450,Ford Motor | F-450,Camiones ligeros,Pick Ups,4148,0,2021-01-01,2025-12-01,54.0,849.0,794.0,655.0,915.0,935.0,0.0,Completa (vende ene-21 y dic-25)
+Ford Motor | F-550,Ford Motor,Ford Motor,F-550,Ford Motor | F-550,Camiones ligeros,Pick Ups,3252,0,2021-01-01,2025-12-01,56.0,529.0,613.0,514.0,755.0,841.0,0.0,Completa (vende ene-21 y dic-25)
+Ford Motor | F450 Diesel,Ford Motor,Ford Motor,F450 Diesel,Ford Motor | F450 Diesel,Camiones ligeros,Pick Ups,279,0,2021-01-01,2024-07-01,4.0,68.0,0.0,98.0,113.0,0.0,0.0,Sale antes de 2025
+Ford Motor | F550 Diesel,Ford Motor,Ford Motor,F550 Diesel,Ford Motor | F550 Diesel,Camiones ligeros,Pick Ups,29,0,2021-01-01,2021-07-01,2.0,29.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Ford Motor | Figo Sedan,Ford Motor,Ford Motor,Figo Sedan,Ford Motor | Figo Sedan,Automóviles,Subcompactos,7031,0,2021-01-01,2022-03-01,15.0,5610.0,1421.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Ford Motor | Ford GT,Ford Motor,Ford Motor,Ford GT,Ford Motor | Ford GT,Automóviles,Deportivos,55,0,2021-06-01,2022-04-01,5.0,24.0,31.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Ford Motor | Fusion,Ford Motor,Ford Motor,Fusion,Ford Motor | Fusion,Automóviles,Compactos,44,44,2021-01-01,2021-07-01,7.0,44.0,0.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+Ford Motor | Fusion Hibrido,Ford Motor,Ford Motor,Fusion Hibrido,Ford Motor | Fusion Hibrido,Automóviles,Compactos,107,107,2021-01-01,2021-07-01,7.0,107.0,0.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+Ford Motor | Lobo Crew Cab,Ford Motor,Ford Motor,Lobo Crew Cab,Ford Motor | Lobo Crew Cab,Camiones ligeros,Pick Ups,14355,0,2021-01-01,2025-11-01,45.0,2751.0,3279.0,4121.0,3084.0,1120.0,0.0,Presente 2021 y 2025 (meses parciales)
+Ford Motor | Lobo Regular Cab,Ford Motor,Ford Motor,Lobo Regular Cab,Ford Motor | Lobo Regular Cab,Camiones ligeros,Pick Ups,4716,0,2021-01-01,2025-12-01,17.0,761.0,59.0,649.0,937.0,2310.0,0.0,Completa (vende ene-21 y dic-25)
+Ford Motor | Maverick,Ford Motor,Ford Motor,Maverick,Ford Motor | Maverick,Camiones ligeros,Pick Ups,10808,10808,2021-06-01,2025-12-01,52.0,847.0,2286.0,2345.0,2555.0,2775.0,1.0,Presente 2021 y 2025 (meses parciales)
+Ford Motor | Mustang,Ford Motor,Ford Motor,Mustang,Ford Motor | Mustang,Automóviles,Deportivos,3715,0,2021-01-01,2025-12-01,58.0,607.0,718.0,684.0,923.0,783.0,0.0,Completa (vende ene-21 y dic-25)
+Ford Motor | Mustang Mach-E,Ford Motor,Ford Motor,Mustang Mach-E,Ford Motor | Mustang Mach-E,Camiones ligeros,SUV's,398,398,2022-04-01,2025-12-01,42.0,0.0,66.0,66.0,122.0,144.0,1.0,Entra después de 2021
+Ford Motor | New F150 / F-150,Ford Motor,Ford Motor,New F150 / F-150,Ford Motor | New F150 / F-150,Camiones ligeros,Pick Ups,17292,0,2021-01-01,2025-12-01,58.0,1266.0,2689.0,3667.0,4201.0,5469.0,0.0,Completa (vende ene-21 y dic-25)
+Ford Motor | Ranger,Ford Motor,Ford Motor,Ranger,Ford Motor | Ranger,Camiones ligeros,Pick Ups,24924,0,2021-02-01,2025-12-01,47.0,2784.0,4742.0,4357.0,6465.0,6576.0,0.0,Presente 2021 y 2025 (meses parciales)
+Ford Motor | Ranger Crew Cab,Ford Motor,Ford Motor,Ranger Crew Cab,Ford Motor | Ranger Crew Cab,Camiones ligeros,Pick Ups,7008,0,2021-01-01,2023-07-01,13.0,4926.0,1723.0,359.0,0.0,0.0,0.0,Sale antes de 2025
+Ford Motor | Territory,Ford Motor,Ford Motor,Territory,Ford Motor | Territory,Camiones ligeros,SUV's,41868,0,2022-10-01,2025-12-01,39.0,0.0,2033.0,12313.0,13217.0,14305.0,0.0,Entra después de 2021
+Ford Motor | Transit,Ford Motor,Ford Motor,Transit,Ford Motor | Transit,Camiones ligeros,SUV's,21564,0,2021-01-01,2025-12-01,59.0,4924.0,2870.0,3459.0,5350.0,4961.0,0.0,Completa (vende ene-21 y dic-25)
+Ford Motor | Transit Courier,Ford Motor,Ford Motor,Transit Courier,Ford Motor | Transit Courier,Camiones ligeros,Pick Ups,5439,0,2021-08-01,2024-01-01,30.0,964.0,2294.0,1572.0,609.0,0.0,0.0,Sale antes de 2025
+Ford Motor | Transit Pasajeros,Ford Motor,Ford Motor,Transit Pasajeros,Ford Motor | Transit Pasajeros,Camiones ligeros,SUV's,503,0,2023-12-01,2023-12-01,1.0,0.0,0.0,503.0,0.0,0.0,0.0,Sale antes de 2025
+Foton | HI VAN EV,Foton,Foton,HI VAN EV,Foton | HI VAN EV,Camiones ligeros,SUV's,3,0,2024-07-01,2025-01-01,3.0,0.0,0.0,0.0,2.0,1.0,0.0,Entra después de 2021
+Foton | HI-VAN,Foton,Foton,HI-VAN,Foton | HI-VAN,Camiones ligeros,SUV's,303,0,2024-03-01,2025-12-01,13.0,0.0,0.0,0.0,183.0,120.0,0.0,Entra después de 2021
+Foton | MILER,Foton,Foton,MILER,Foton | MILER,Camiones ligeros,Pick Ups,158,0,2024-01-01,2025-06-01,13.0,0.0,0.0,0.0,146.0,12.0,0.0,Entra después de 2021
+Foton | S3,Foton,Foton,S3,Foton | S3,Camiones ligeros,Pick Ups,405,0,2024-01-01,2025-12-01,22.0,0.0,0.0,0.0,158.0,247.0,0.0,Entra después de 2021
+Foton | S3 EV,Foton,Foton,S3 EV,Foton | S3 EV,Camiones ligeros,Pick Ups,83,0,2024-01-01,2025-12-01,14.0,0.0,0.0,0.0,43.0,40.0,0.0,Entra después de 2021
+Foton | TM 3,Foton,Foton,TM 3,Foton | TM 3,Camiones ligeros,Pick Ups,1376,0,2024-01-01,2025-10-01,19.0,0.0,0.0,0.0,767.0,609.0,0.0,Entra después de 2021
+Foton | TM EV,Foton,Foton,TM EV,Foton | TM EV,Camiones ligeros,Pick Ups,23,0,2024-03-01,2025-11-01,10.0,0.0,0.0,0.0,16.0,7.0,0.0,Entra después de 2021
+Foton | TUNLAND,Foton,Foton,TUNLAND,Foton | TUNLAND,Camiones ligeros,Pick Ups,1573,0,2024-01-01,2025-12-01,24.0,0.0,0.0,0.0,802.0,771.0,0.0,Entra después de 2021
+Foton | Tunland EV,Foton,Foton,Tunland EV,Foton | Tunland EV,Camiones ligeros,Pick Ups,4,0,2025-03-01,2025-11-01,4.0,0.0,0.0,0.0,0.0,4.0,0.0,Entra después de 2021
+Foton | VIEW,Foton,Foton,VIEW,Foton | VIEW,Camiones ligeros,SUV's,741,0,2024-02-01,2025-12-01,21.0,0.0,0.0,0.0,315.0,426.0,0.0,Entra después de 2021
+Foton | VIEW EV,Foton,Foton,VIEW EV,Foton | VIEW EV,Camiones ligeros,SUV's,24,0,2024-02-01,2024-10-01,4.0,0.0,0.0,0.0,24.0,0.0,0.0,Sale antes de 2025
+Foton | Wonder EV,Foton,Foton,Wonder EV,Foton | Wonder EV,Camiones ligeros,Pick Ups,23,0,2025-01-01,2025-12-01,4.0,0.0,0.0,0.0,0.0,23.0,0.0,Entra después de 2021
+GAC | AION ES,GAC,GAC,AION ES,GAC | AION ES,Automóviles,Compactos,969,0,2024-12-01,2025-12-01,11.0,0.0,0.0,0.0,100.0,869.0,0.0,Entra después de 2021
+GAC | AION UT,GAC,GAC,AION UT,GAC | AION UT,Automóviles,Compactos,319,0,2025-11-01,2025-12-01,2.0,0.0,0.0,0.0,0.0,319.0,0.0,Entra después de 2021
+GAC | AION Y,GAC,GAC,AION Y,GAC | AION Y,Camiones ligeros,SUV's,93,0,2024-11-01,2025-12-01,12.0,0.0,0.0,0.0,3.0,90.0,0.0,Entra después de 2021
+GAC | Emkoo,GAC,GAC,Emkoo,GAC | Emkoo,Camiones ligeros,SUV's,1477,0,2024-03-01,2025-12-01,18.0,0.0,0.0,0.0,269.0,1208.0,0.0,Entra después de 2021
+GAC | Emzoom,GAC,GAC,Emzoom,GAC | Emzoom,Camiones ligeros,SUV's,6011,0,2024-01-01,2025-12-01,24.0,0.0,0.0,0.0,2455.0,3556.0,0.0,Entra después de 2021
+GAC | GN8,GAC,GAC,GN8,GAC | GN8,Camiones ligeros,Minivans,593,0,2024-04-01,2025-12-01,20.0,0.0,0.0,0.0,229.0,364.0,0.0,Entra después de 2021
+GAC | GS4,GAC,GAC,GS4,GAC | GS4,Camiones ligeros,SUV's,376,0,2025-04-01,2025-12-01,9.0,0.0,0.0,0.0,0.0,376.0,0.0,Entra después de 2021
+GAC | GS8,GAC,GAC,GS8,GAC | GS8,Camiones ligeros,SUV's,1851,0,2024-01-01,2025-12-01,24.0,0.0,0.0,0.0,827.0,1024.0,0.0,Entra después de 2021
+GAC | HYPTEC HT,GAC,GAC,HYPTEC HT,GAC | HYPTEC HT,Camiones ligeros,SUV's,7,0,2025-10-01,2025-12-01,3.0,0.0,0.0,0.0,0.0,7.0,0.0,Entra después de 2021
+Geely | Cityray,Geely,Geely,Cityray,Geely | Cityray,Camiones ligeros,SUV's,1813,0,2025-01-01,2025-12-01,12.0,0.0,0.0,0.0,0.0,1813.0,0.0,Entra después de 2021
+Geely | Coolray,Geely,Geely,Coolray,Geely | Coolray,Camiones ligeros,SUV's,6162,0,2024-01-01,2025-12-01,23.0,0.0,0.0,0.0,2905.0,3257.0,0.0,Entra después de 2021
+Geely | EX2,Geely,Geely,EX2,Geely | EX2,Camiones ligeros,SUV's,79,0,2025-07-01,2025-07-01,1.0,0.0,0.0,0.0,0.0,79.0,0.0,Entra después de 2021
+Geely | EX5,Geely,Geely,EX5,Geely | EX5,Camiones ligeros,SUV's,145,0,2025-08-01,2025-12-01,5.0,0.0,0.0,0.0,0.0,145.0,0.0,Entra después de 2021
+Geely | EX5 EM-i,Geely,Geely,EX5 EM-i,Geely | EX5 EM-i,Camiones ligeros,SUV's,1920,0,2025-11-01,2025-12-01,2.0,0.0,0.0,0.0,0.0,1920.0,0.0,Entra después de 2021
+Geely | Emgrand,Geely,Geely,Emgrand,Geely | Emgrand,Automóviles,Subcompactos,12851,0,2024-02-01,2025-12-01,16.0,0.0,0.0,0.0,878.0,11973.0,0.0,Entra después de 2021
+Geely | Geometry C,Geely,Geely,Geometry C,Geely | Geometry C,Camiones ligeros,SUV's,191,0,2024-02-01,2025-05-01,16.0,0.0,0.0,0.0,136.0,55.0,0.0,Entra después de 2021
+Geely | Gx3 Pro,Geely,Geely,Gx3 Pro,Geely | Gx3 Pro,Camiones ligeros,SUV's,1737,0,2024-05-01,2025-12-01,20.0,0.0,0.0,0.0,859.0,878.0,0.0,Entra después de 2021
+Geely | Monjaro,Geely,Geely,Monjaro,Geely | Monjaro,Camiones ligeros,SUV's,777,0,2025-07-01,2025-12-01,6.0,0.0,0.0,0.0,0.0,777.0,0.0,Entra después de 2021
+Geely | Okavango,Geely,Geely,Okavango,Geely | Okavango,Camiones ligeros,SUV's,456,0,2024-05-01,2025-12-01,20.0,0.0,0.0,0.0,262.0,194.0,0.0,Entra después de 2021
+Geely | Starray,Geely,Geely,Starray,Geely | Starray,Camiones ligeros,SUV's,2723,0,2024-05-01,2025-12-01,20.0,0.0,0.0,0.0,1556.0,1167.0,0.0,Entra después de 2021
+General Motors | Acadia,General Motors,General Motors,Acadia,General Motors | Acadia,Camiones ligeros,SUV's,3378,0,2021-01-01,2025-12-01,60.0,495.0,750.0,502.0,569.0,1062.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Ats 4p,General Motors,General Motors,Ats 4p,General Motors | Ats 4p,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Avalanche UUV,General Motors,General Motors,Avalanche UUV,General Motors | Avalanche UUV,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Aveo,General Motors,General Motors,Aveo,General Motors | Aveo,Automóviles,Subcompactos,239710,5,2021-01-01,2025-12-01,60.0,37039.0,30850.0,52254.0,58503.0,61064.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Aveo HB,General Motors,General Motors,Aveo HB,General Motors | Aveo HB,Automóviles,Subcompactos,23,0,2023-03-01,2023-03-01,1.0,0.0,0.0,23.0,0.0,0.0,0.0,Sale antes de 2025
+General Motors | Beat,General Motors,General Motors,Beat,General Motors | Beat,Automóviles,Subcompactos,5630,0,2021-01-01,2023-10-01,12.0,5625.0,1.0,4.0,0.0,0.0,0.0,Sale antes de 2025
+General Motors | Beat 4 PTAS.,General Motors,General Motors,Beat 4 PTAS.,General Motors | Beat 4 PTAS.,Automóviles,Subcompactos,13649,0,2021-01-01,2023-10-01,18.0,13640.0,8.0,1.0,0.0,0.0,0.0,Sale antes de 2025
+General Motors | Blazer,General Motors,General Motors,Blazer,General Motors | Blazer,Camiones ligeros,SUV's,4031,4031,2021-01-01,2025-12-01,60.0,930.0,1160.0,866.0,631.0,444.0,1.0,Completa (vende ene-21 y dic-25)
+General Motors | Blazer EV,General Motors,General Motors,Blazer EV,General Motors | Blazer EV,Camiones ligeros,SUV's,140,140,2024-11-01,2025-12-01,14.0,0.0,0.0,0.0,49.0,91.0,1.0,Entra después de 2021
+General Motors | Bolt,General Motors,General Motors,Bolt,General Motors | Bolt,Automóviles,Subcompactos,17,0,2021-02-01,2021-07-01,6.0,17.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+General Motors | Bolt EUV,General Motors,General Motors,Bolt EUV,General Motors | Bolt EUV,Camiones ligeros,SUV's,381,0,2022-04-01,2025-10-01,36.0,0.0,42.0,146.0,188.0,5.0,0.0,Entra después de 2021
+General Motors | Brightdrop,General Motors,General Motors,Brightdrop,General Motors | Brightdrop,Camiones ligeros,Minivans,6,0,2025-02-01,2025-10-01,4.0,0.0,0.0,0.0,0.0,6.0,0.0,Entra después de 2021
+General Motors | Camaro,General Motors,General Motors,Camaro,General Motors | Camaro,Automóviles,Deportivos,338,0,2021-01-01,2025-02-01,42.0,91.0,87.0,104.0,55.0,1.0,0.0,Presente 2021 y 2025 (meses parciales)
+General Motors | Camaro Convertible,General Motors,General Motors,Camaro Convertible,General Motors | Camaro Convertible,Automóviles,De Lujo,2,0,2021-03-01,2021-07-01,2.0,2.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+General Motors | Canyon Crew Cab 4x4,General Motors,General Motors,Canyon Crew Cab 4x4,General Motors | Canyon Crew Cab 4x4,Camiones ligeros,Pick Ups,3230,0,2023-06-01,2025-12-01,31.0,0.0,0.0,246.0,1392.0,1592.0,0.0,Entra después de 2021
+General Motors | Captiva SUV,General Motors,General Motors,Captiva SUV,General Motors | Captiva SUV,Camiones ligeros,SUV's,81282,0,2021-03-01,2025-12-01,58.0,10761.0,19178.0,17345.0,17349.0,16649.0,0.0,Presente 2021 y 2025 (meses parciales)
+General Motors | Captiva Sport,General Motors,General Motors,Captiva Sport,General Motors | Captiva Sport,Camiones ligeros,SUV's,1,1,2023-11-01,2023-11-01,1.0,0.0,0.0,1.0,0.0,0.0,1.0,Sale antes de 2025
+General Motors | Cavalier 4 Ptas,General Motors,General Motors,Cavalier 4 Ptas,General Motors | Cavalier 4 Ptas,Automóviles,Compactos,16643,0,2021-01-01,2025-12-01,60.0,5827.0,5549.0,2501.0,2529.0,237.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Chevrolet Express Cargo Van,General Motors,General Motors,Chevrolet Express Cargo Van,General Motors | Chevrolet Express Cargo Van,Camiones ligeros,Minivans,489,0,2021-01-01,2025-12-01,46.0,48.0,23.0,124.0,165.0,129.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Chevrolet Express Cutaway,General Motors,General Motors,Chevrolet Express Cutaway,General Motors | Chevrolet Express Cutaway,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Chevrolet Express MAX Cargo Van,General Motors,General Motors,Chevrolet Express MAX Cargo Van,General Motors | Chevrolet Express MAX Cargo Van,Camiones ligeros,Minivans,749,0,2025-04-01,2025-12-01,9.0,0.0,0.0,0.0,0.0,749.0,0.0,Entra después de 2021
+General Motors | Chevrolet Express Passenger Van,General Motors,General Motors,Chevrolet Express Passenger Van,General Motors | Chevrolet Express Passenger Van,Camiones ligeros,Minivans,663,0,2021-01-01,2025-12-01,59.0,86.0,92.0,180.0,160.0,145.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Chevy 3 Ptas,General Motors,General Motors,Chevy 3 Ptas,General Motors | Chevy 3 Ptas,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Chevy 4 PTAS,General Motors,General Motors,Chevy 4 PTAS,General Motors | Chevy 4 PTAS,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Cheyenne Cabina Regular,General Motors,General Motors,Cheyenne Cabina Regular,General Motors | Cheyenne Cabina Regular,Camiones ligeros,Pick Ups,4274,4274,2021-01-01,2025-12-01,60.0,682.0,965.0,1256.0,758.0,613.0,1.0,Completa (vende ene-21 y dic-25)
+General Motors | Cheyenne Doble Cabina,General Motors,General Motors,Cheyenne Doble Cabina,General Motors | Cheyenne Doble Cabina,Camiones ligeros,Pick Ups,14126,14125,2021-01-01,2025-12-01,60.0,2226.0,3503.0,3359.0,2139.0,2899.0,0.9999,Completa (vende ene-21 y dic-25)
+General Motors | Colorado Doble Cabina,General Motors,General Motors,Colorado Doble Cabina,General Motors | Colorado Doble Cabina,Camiones ligeros,Pick Ups,8270,0,2021-01-01,2025-12-01,60.0,955.0,1460.0,1442.0,2369.0,2044.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Corvette,General Motors,General Motors,Corvette,General Motors | Corvette,Automóviles,Deportivos,378,0,2021-01-01,2025-12-01,58.0,101.0,62.0,62.0,65.0,88.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Corvette 2 Pts. Convertible,General Motors,General Motors,Corvette 2 Pts. Convertible,General Motors | Corvette 2 Pts. Convertible,Automóviles,De Lujo,152,0,2021-03-01,2025-12-01,48.0,43.0,42.0,25.0,14.0,28.0,0.0,Presente 2021 y 2025 (meses parciales)
+General Motors | Cruze 4 PTAS,General Motors,General Motors,Cruze 4 PTAS,General Motors | Cruze 4 PTAS,Automóviles,Compactos,4,4,2021-08-01,2024-01-01,4.0,1.0,1.0,1.0,1.0,0.0,1.0,Sale antes de 2025
+General Motors | Cruze 5 Ptas,General Motors,General Motors,Cruze 5 Ptas,General Motors | Cruze 5 Ptas,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Cts 2 Ptas,General Motors,General Motors,Cts 2 Ptas,General Motors | Cts 2 Ptas,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Cts 4 Ptas,General Motors,General Motors,Cts 4 Ptas,General Motors | Cts 4 Ptas,Automóviles,De Lujo,2,0,2021-03-01,2021-03-01,1.0,2.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+General Motors | Enclave,General Motors,General Motors,Enclave,General Motors | Enclave,Camiones ligeros,SUV's,2419,0,2021-01-01,2025-12-01,60.0,388.0,582.0,549.0,280.0,620.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Encore,General Motors,General Motors,Encore,General Motors | Encore,Camiones ligeros,SUV's,3879,0,2021-01-01,2025-12-01,60.0,1070.0,724.0,996.0,646.0,443.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Envision SUV,General Motors,General Motors,Envision SUV,General Motors | Envision SUV,Camiones ligeros,SUV's,2375,0,2021-01-01,2025-12-01,60.0,390.0,310.0,462.0,640.0,573.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Envista SUV,General Motors,General Motors,Envista SUV,General Motors | Envista SUV,Camiones ligeros,SUV's,4020,0,2023-09-01,2025-12-01,28.0,0.0,0.0,186.0,1720.0,2114.0,0.0,Entra después de 2021
+General Motors | Epica,General Motors,General Motors,Epica,General Motors | Epica,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Equinox EV,General Motors,General Motors,Equinox EV,General Motors | Equinox EV,Camiones ligeros,SUV's,384,384,2024-08-01,2025-12-01,17.0,0.0,0.0,0.0,181.0,203.0,1.0,Entra después de 2021
+General Motors | Equinox SUV,General Motors,General Motors,Equinox SUV,General Motors | Equinox SUV,Camiones ligeros,SUV's,453,453,2021-01-01,2022-11-01,17.0,443.0,10.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+General Motors | Escalade ESV SUV AWD,General Motors,General Motors,Escalade ESV SUV AWD,General Motors | Escalade ESV SUV AWD,Camiones ligeros,Minivans,3045,267,2021-01-01,2025-12-01,60.0,603.0,870.0,495.0,418.0,659.0,0.0877,Completa (vende ene-21 y dic-25)
+General Motors | Escalade EXT UUV 4X4,General Motors,General Motors,Escalade EXT UUV 4X4,General Motors | Escalade EXT UUV 4X4,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Escalade Suv,General Motors,General Motors,Escalade Suv,General Motors | Escalade Suv,Camiones ligeros,Minivans,2015,0,2021-01-01,2025-12-01,60.0,329.0,273.0,360.0,370.0,683.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | GMC Sierra Cabina Regular,General Motors,General Motors,GMC Sierra Cabina Regular,General Motors | GMC Sierra Cabina Regular,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | GMC Sierra Doble Cabina,General Motors,General Motors,GMC Sierra Doble Cabina,General Motors | GMC Sierra Doble Cabina,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Groove SUV,General Motors,General Motors,Groove SUV,General Motors | Groove SUV,Camiones ligeros,SUV's,66117,0,2021-10-01,2025-12-01,51.0,2919.0,15883.0,15912.0,14002.0,17401.0,0.0,Presente 2021 y 2025 (meses parciales)
+General Motors | Hummer EV Pickup,General Motors,General Motors,Hummer EV Pickup,General Motors | Hummer EV Pickup,Camiones ligeros,Pick Ups,109,0,2024-11-01,2025-12-01,14.0,0.0,0.0,0.0,16.0,93.0,0.0,Entra después de 2021
+General Motors | Hummer EV SUV,General Motors,General Motors,Hummer EV SUV,General Motors | Hummer EV SUV,Camiones ligeros,SUV's,118,0,2024-11-01,2025-12-01,14.0,0.0,0.0,0.0,18.0,100.0,0.0,Entra después de 2021
+"General Motors | Kodiak Chassis Cab Class 7 PBV33,000",General Motors,General Motors,"Kodiak Chassis Cab Class 7 PBV33,000","General Motors | Kodiak Chassis Cab Class 7 PBV33,000",No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Lacrosse,General Motors,General Motors,Lacrosse,General Motors | Lacrosse,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Lyriq SUV,General Motors,General Motors,Lyriq SUV,General Motors | Lyriq SUV,Camiones ligeros,SUV's,140,0,2023-12-01,2025-12-01,24.0,0.0,0.0,1.0,84.0,55.0,0.0,Entra después de 2021
+General Motors | Malibu 4 Ptas,General Motors,General Motors,Malibu 4 Ptas,General Motors | Malibu 4 Ptas,Automóviles,Compactos,1,0,2023-07-01,2023-07-01,1.0,0.0,0.0,1.0,0.0,0.0,0.0,Sale antes de 2025
+General Motors | Matiz 5 Ptas,General Motors,General Motors,Matiz 5 Ptas,General Motors | Matiz 5 Ptas,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Montana Crew Cab,General Motors,General Motors,Montana Crew Cab,General Motors | Montana Crew Cab,Camiones ligeros,Pick Ups,7861,0,2023-08-01,2025-12-01,29.0,0.0,0.0,1085.0,3353.0,3423.0,0.0,Entra después de 2021
+General Motors | Onix,General Motors,General Motors,Onix,General Motors | Onix,Automóviles,Compactos,86870,28179,2021-01-01,2025-12-01,60.0,12362.0,26280.0,18545.0,17919.0,11764.0,0.3244,Completa (vende ene-21 y dic-25)
+General Motors | Optiq,General Motors,General Motors,Optiq,General Motors | Optiq,Camiones ligeros,SUV's,99,99,2025-03-01,2025-12-01,10.0,0.0,0.0,0.0,0.0,99.0,1.0,Entra después de 2021
+General Motors | Regal,General Motors,General Motors,Regal,General Motors | Regal,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | S10,General Motors,General Motors,S10,General Motors | S10,Camiones ligeros,Pick Ups,37810,0,2024-03-01,2025-12-01,22.0,0.0,0.0,0.0,16773.0,21037.0,0.0,Entra después de 2021
+General Motors | S10 Max Cabina Regular,General Motors,General Motors,S10 Max Cabina Regular,General Motors | S10 Max Cabina Regular,Camiones ligeros,Pick Ups,3445,0,2022-04-01,2024-02-01,23.0,0.0,498.0,2534.0,413.0,0.0,0.0,Sale antes de 2025
+General Motors | S10 Max Chassis,General Motors,General Motors,S10 Max Chassis,General Motors | S10 Max Chassis,Camiones ligeros,Pick Ups,7344,0,2022-04-01,2024-02-01,23.0,0.0,2460.0,4218.0,666.0,0.0,0.0,Sale antes de 2025
+General Motors | S10 Max Doble Cabina,General Motors,General Motors,S10 Max Doble Cabina,General Motors | S10 Max Doble Cabina,Camiones ligeros,Pick Ups,19825,0,2022-04-01,2024-02-01,23.0,0.0,6321.0,10883.0,2621.0,0.0,0.0,Sale antes de 2025
+General Motors | SRX SUV,General Motors,General Motors,SRX SUV,General Motors | SRX SUV,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Sierra Cabina Regular,General Motors,General Motors,Sierra Cabina Regular,General Motors | Sierra Cabina Regular,Camiones ligeros,Pick Ups,4528,4528,2021-01-01,2025-12-01,60.0,724.0,795.0,1017.0,1045.0,947.0,1.0,Completa (vende ene-21 y dic-25)
+General Motors | Sierra Doble Cabina,General Motors,General Motors,Sierra Doble Cabina,General Motors | Sierra Doble Cabina,Camiones ligeros,Pick Ups,10685,9163,2021-01-01,2025-12-01,60.0,1638.0,1587.0,2567.0,2575.0,2318.0,0.8576,Completa (vende ene-21 y dic-25)
+General Motors | Silverado 1500 Cabina Regular,General Motors,General Motors,Silverado 1500 Cabina Regular,General Motors | Silverado 1500 Cabina Regular,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Silverado 2500 Cabina Extendida,General Motors,General Motors,Silverado 2500 Cabina Extendida,General Motors | Silverado 2500 Cabina Extendida,Camiones ligeros,Pick Ups,1,0,2023-10-01,2023-10-01,1.0,0.0,0.0,1.0,0.0,0.0,0.0,Sale antes de 2025
+General Motors | Silverado 2500 Cabina Regular,General Motors,General Motors,Silverado 2500 Cabina Regular,General Motors | Silverado 2500 Cabina Regular,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Silverado 2500 Doble Cabina,General Motors,General Motors,Silverado 2500 Doble Cabina,General Motors | Silverado 2500 Doble Cabina,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Silverado 3500 Chassis Cab,General Motors,General Motors,Silverado 3500 Chassis Cab,General Motors | Silverado 3500 Chassis Cab,Camiones ligeros,Pick Ups,2961,2961,2021-01-01,2025-12-01,60.0,586.0,801.0,590.0,420.0,564.0,1.0,Completa (vende ene-21 y dic-25)
+General Motors | Silverado 3500 HD Chassis Cab Heavy Duty,General Motors,General Motors,Silverado 3500 HD Chassis Cab Heavy Duty,General Motors | Silverado 3500 HD Chassis Cab Heavy Duty,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Silverado Cabina Regular,General Motors,General Motors,Silverado Cabina Regular,General Motors | Silverado Cabina Regular,Camiones ligeros,Pick Ups,12580,12580,2021-01-01,2025-12-01,60.0,1077.0,693.0,415.0,9661.0,734.0,1.0,Completa (vende ene-21 y dic-25)
+General Motors | Silverado Doble Cabina,General Motors,General Motors,Silverado Doble Cabina,General Motors | Silverado Doble Cabina,Camiones ligeros,Pick Ups,20077,20077,2021-01-01,2025-12-01,60.0,3159.0,3835.0,5801.0,3327.0,3955.0,1.0,Completa (vende ene-21 y dic-25)
+General Motors | Sonic,General Motors,General Motors,Sonic,General Motors | Sonic,Automóviles,Subcompactos,1,1,2022-12-01,2022-12-01,1.0,0.0,1.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+General Motors | Sonic 5 PTS,General Motors,General Motors,Sonic 5 PTS,General Motors | Sonic 5 PTS,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Spark,General Motors,General Motors,Spark,General Motors | Spark,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Spark EUV 4 dr.,General Motors,General Motors,Spark EUV 4 dr.,General Motors | Spark EUV 4 dr.,Camiones ligeros,SUV's,1150,0,2025-07-01,2025-12-01,6.0,0.0,0.0,0.0,0.0,1150.0,0.0,Entra después de 2021
+General Motors | Spark EV 5 Ptas.,General Motors,General Motors,Spark EV 5 Ptas.,General Motors | Spark EV 5 Ptas.,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Spark NG,General Motors,General Motors,Spark NG,General Motors | Spark NG,Automóviles,Subcompactos,3679,0,2021-01-01,2023-08-01,27.0,3562.0,112.0,5.0,0.0,0.0,0.0,Sale antes de 2025
+General Motors | Suburban Suv,General Motors,General Motors,Suburban Suv,General Motors | Suburban Suv,Camiones ligeros,SUV's,11945,0,2021-01-01,2025-12-01,60.0,2408.0,2833.0,2308.0,1721.0,2675.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Tahoe,General Motors,General Motors,Tahoe,General Motors | Tahoe,Camiones ligeros,SUV's,7599,0,2021-01-01,2025-12-01,60.0,1706.0,1550.0,1350.0,1027.0,1966.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Terrain SUV,General Motors,General Motors,Terrain SUV,General Motors | Terrain SUV,Camiones ligeros,SUV's,9505,9505,2021-01-01,2025-12-01,60.0,1015.0,2184.0,2404.0,1967.0,1935.0,1.0,Completa (vende ene-21 y dic-25)
+General Motors | Tornado Pickup,General Motors,General Motors,Tornado Pickup,General Motors | Tornado Pickup,Camiones ligeros,Pick Ups,46,0,2021-01-01,2022-12-01,6.0,44.0,2.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+General Motors | Tornado Van,General Motors,General Motors,Tornado Van,General Motors | Tornado Van,Camiones ligeros,Minivans,66639,0,2021-09-01,2025-12-01,52.0,1779.0,13382.0,14647.0,17849.0,18982.0,0.0,Presente 2021 y 2025 (meses parciales)
+General Motors | Tracker,General Motors,General Motors,Tracker,General Motors | Tracker,Camiones ligeros,SUV's,55435,0,2021-01-01,2025-12-01,60.0,10389.0,17060.0,12098.0,9531.0,6357.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Traverse Suv,General Motors,General Motors,Traverse Suv,General Motors | Traverse Suv,Camiones ligeros,SUV's,3655,0,2021-01-01,2025-12-01,60.0,374.0,454.0,590.0,713.0,1524.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Trax,General Motors,General Motors,Trax,General Motors | Trax,Camiones ligeros,SUV's,15675,15675,2021-01-01,2025-12-01,51.0,87.0,10.0,2288.0,6985.0,6305.0,1.0,Completa (vende ene-21 y dic-25)
+General Motors | Verano,General Motors,General Motors,Verano,General Motors | Verano,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | Volt 4 Ptas.,General Motors,General Motors,Volt 4 Ptas.,General Motors | Volt 4 Ptas.,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+General Motors | XT5 SUV,General Motors,General Motors,XT5 SUV,General Motors | XT5 SUV,Camiones ligeros,SUV's,691,0,2021-01-01,2025-12-01,60.0,131.0,193.0,167.0,133.0,67.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Xt4 Suv,General Motors,General Motors,Xt4 Suv,General Motors | Xt4 Suv,Camiones ligeros,SUV's,819,0,2021-01-01,2025-12-01,57.0,155.0,187.0,127.0,162.0,188.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Yukon Suv,General Motors,General Motors,Yukon Suv,General Motors | Yukon Suv,Camiones ligeros,SUV's,2772,0,2021-01-01,2025-12-01,60.0,608.0,627.0,434.0,406.0,697.0,0.0,Completa (vende ene-21 y dic-25)
+General Motors | Yukon XL,General Motors,General Motors,Yukon XL,General Motors | Yukon XL,Camiones ligeros,SUV's,3322,0,2021-01-01,2025-12-01,60.0,783.0,827.0,573.0,465.0,674.0,0.0,Completa (vende ene-21 y dic-25)
+Great Wall Motor | HAVAL H6,Great Wall Motor,Great Wall Motor,HAVAL H6,Great Wall Motor | HAVAL H6,Camiones ligeros,SUV's,6629,0,2023-10-01,2025-12-01,27.0,0.0,0.0,480.0,3378.0,2771.0,0.0,Entra después de 2021
+Great Wall Motor | HAVAL Jolion,Great Wall Motor,Great Wall Motor,HAVAL Jolion,Great Wall Motor | HAVAL Jolion,Camiones ligeros,SUV's,13540,0,2023-11-01,2025-12-01,26.0,0.0,0.0,53.0,6374.0,7113.0,0.0,Entra después de 2021
+Great Wall Motor | ORA 03,Great Wall Motor,Great Wall Motor,ORA 03,Great Wall Motor | ORA 03,Automóviles,Subcompactos,1351,0,2023-10-01,2025-12-01,27.0,0.0,0.0,127.0,858.0,366.0,0.0,Entra después de 2021
+Great Wall Motor | POER,Great Wall Motor,Great Wall Motor,POER,Great Wall Motor | POER,Camiones ligeros,Pick Ups,6668,0,2024-04-01,2025-12-01,21.0,0.0,0.0,0.0,2717.0,3951.0,0.0,Entra después de 2021
+Great Wall Motor | POER 500,Great Wall Motor,Great Wall Motor,POER 500,Great Wall Motor | POER 500,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Great Wall Motor | TANK 300,Great Wall Motor,Great Wall Motor,TANK 300,Great Wall Motor | TANK 300,Camiones ligeros,SUV's,1923,0,2024-03-01,2025-12-01,22.0,0.0,0.0,0.0,1077.0,846.0,0.0,Entra después de 2021
+Great Wall Motor | TANK 500,Great Wall Motor,Great Wall Motor,TANK 500,Great Wall Motor | TANK 500,Camiones ligeros,SUV's,340,0,2024-10-01,2025-12-01,15.0,0.0,0.0,0.0,51.0,289.0,0.0,Entra después de 2021
+Honda | Accord,Honda,Honda,Accord,Honda | Accord,Automóviles,De Lujo,4590,0,2021-01-01,2025-12-01,55.0,1244.0,1182.0,460.0,948.0,756.0,0.0,Completa (vende ene-21 y dic-25)
+Honda | BR-V,Honda,Honda,BR-V,Honda | BR-V,Camiones ligeros,SUV's,22414,0,2021-01-01,2025-12-01,60.0,3819.0,3508.0,3846.0,5381.0,5860.0,0.0,Completa (vende ene-21 y dic-25)
+Honda | CR-V,Honda,Honda,CR-V,Honda | CR-V,Camiones ligeros,SUV's,56935,0,2021-01-01,2025-12-01,60.0,11537.0,9902.0,12405.0,11988.0,11103.0,0.0,Completa (vende ene-21 y dic-25)
+Honda | Civic,Honda,Honda,Civic,Honda | Civic,Automóviles,Compactos,17412,0,2021-01-01,2025-12-01,60.0,3717.0,3437.0,3254.0,3170.0,3834.0,0.0,Completa (vende ene-21 y dic-25)
+Honda | Fit,Honda,Honda,Fit,Honda | Fit,Automóviles,Subcompactos,239,239,2021-01-01,2021-07-01,5.0,239.0,0.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+Honda | HR-V,Honda,Honda,HR-V,Honda | HR-V,Camiones ligeros,SUV's,49528,49528,2021-01-01,2025-12-01,60.0,12768.0,8264.0,9061.0,9366.0,10069.0,1.0,Completa (vende ene-21 y dic-25)
+Honda | Honda City,Honda,Honda,Honda City,Honda | Honda City,Automóviles,Compactos,37614,0,2021-01-01,2025-12-01,60.0,7200.0,10477.0,6122.0,8057.0,5758.0,0.0,Completa (vende ene-21 y dic-25)
+Honda | Honda Pilot,Honda,Honda,Honda Pilot,Honda | Honda Pilot,Camiones ligeros,SUV's,6022,0,2021-01-01,2025-12-01,60.0,780.0,965.0,859.0,1744.0,1674.0,0.0,Completa (vende ene-21 y dic-25)
+Honda | Insight Hybrid,Honda,Honda,Insight Hybrid,Honda | Insight Hybrid,Automóviles,Compactos,827,0,2021-01-01,2022-11-01,23.0,343.0,484.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Honda | Odyssey,Honda,Honda,Odyssey,Honda | Odyssey,Camiones ligeros,Minivans,6876,0,2021-01-01,2025-12-01,58.0,1172.0,876.0,1784.0,1682.0,1362.0,0.0,Completa (vende ene-21 y dic-25)
+Hyundai | Accent Hatchback,Hyundai,Hyundai,Accent Hatchback,Hyundai | Accent Hatchback,Automóviles,Subcompactos,2525,2525,2021-01-01,2022-10-01,22.0,1496.0,1029.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+Hyundai | Accent Sedan,Hyundai,Hyundai,Accent Sedan,Hyundai | Accent Sedan,Automóviles,Subcompactos,7565,7565,2021-01-01,2022-09-01,21.0,4068.0,3497.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+Hyundai | Creta,Hyundai,Hyundai,Creta,Hyundai | Creta,Camiones ligeros,SUV's,78539,0,2021-01-01,2025-12-01,60.0,10025.0,11962.0,16447.0,18558.0,21547.0,0.0,Completa (vende ene-21 y dic-25)
+Hyundai | Elantra,Hyundai,Hyundai,Elantra,Hyundai | Elantra,Automóviles,Compactos,4909,0,2021-01-01,2025-12-01,60.0,1267.0,1176.0,1237.0,707.0,522.0,0.0,Completa (vende ene-21 y dic-25)
+Hyundai | Genesis,Hyundai,Hyundai,Genesis,Hyundai | Genesis,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Hyundai | Grand I10,Hyundai,Hyundai,Grand I10,Hyundai | Grand I10,Automóviles,Subcompactos,40355,0,2021-01-01,2025-12-01,60.0,5936.0,5759.0,6296.0,10347.0,12017.0,0.0,Completa (vende ene-21 y dic-25)
+Hyundai | Grand I10 Sedán,Hyundai,Hyundai,Grand I10 Sedán,Hyundai | Grand I10 Sedán,Automóviles,Subcompactos,45920,0,2021-01-01,2025-12-01,60.0,9427.0,7520.0,8046.0,9477.0,11450.0,0.0,Completa (vende ene-21 y dic-25)
+Hyundai | HB20 HATCHBACK,Hyundai,Hyundai,HB20 HATCHBACK,Hyundai | HB20 HATCHBACK,Automóviles,Compactos,3266,0,2022-10-01,2025-12-01,39.0,0.0,202.0,1423.0,1123.0,518.0,0.0,Entra después de 2021
+Hyundai | HB20 SEDAN,Hyundai,Hyundai,HB20 SEDAN,Hyundai | HB20 SEDAN,Automóviles,Compactos,15899,0,2022-11-01,2025-12-01,38.0,0.0,1118.0,8376.0,4228.0,2177.0,0.0,Entra después de 2021
+Hyundai | IX35,Hyundai,Hyundai,IX35,Hyundai | IX35,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Hyundai | Ioniq,Hyundai,Hyundai,Ioniq,Hyundai | Ioniq,Automóviles,Compactos,171,0,2021-01-01,2022-02-01,13.0,161.0,10.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Hyundai | Ioniq 5,Hyundai,Hyundai,Ioniq 5,Hyundai | Ioniq 5,Automóviles,Compactos,89,0,2024-06-01,2025-12-01,19.0,0.0,0.0,0.0,51.0,38.0,0.0,Entra después de 2021
+Hyundai | Palisade,Hyundai,Hyundai,Palisade,Hyundai | Palisade,Camiones ligeros,SUV's,1497,0,2021-11-01,2025-12-01,47.0,105.0,215.0,411.0,430.0,336.0,0.0,Presente 2021 y 2025 (meses parciales)
+Hyundai | Santa FE 7 P,Hyundai,Hyundai,Santa FE 7 P,Hyundai | Santa FE 7 P,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Hyundai | Santa Fe,Hyundai,Hyundai,Santa Fe,Hyundai | Santa Fe,Camiones ligeros,SUV's,3074,0,2021-01-01,2025-12-01,60.0,374.0,510.0,487.0,954.0,749.0,0.0,Completa (vende ene-21 y dic-25)
+Hyundai | Sonata,Hyundai,Hyundai,Sonata,Hyundai | Sonata,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Hyundai | Starex,Hyundai,Hyundai,Starex,Hyundai | Starex,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Hyundai | Tucson,Hyundai,Hyundai,Tucson,Hyundai | Tucson,Camiones ligeros,SUV's,32316,0,2021-01-01,2025-12-01,60.0,4350.0,8359.0,7034.0,7430.0,5143.0,0.0,Completa (vende ene-21 y dic-25)
+Hyundai | Veloster,Hyundai,Hyundai,Veloster,Hyundai | Veloster,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Infiniti | Infiniti,Infiniti,Infiniti,Infiniti,Infiniti | Infiniti,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Infiniti | Q50,Infiniti,Infiniti,Q50,Infiniti | Q50,Automóviles,De Lujo,83,0,2021-01-01,2021-12-01,12.0,83.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Infiniti | Q60,Infiniti,Infiniti,Q60,Infiniti | Q60,Automóviles,De Lujo,33,0,2021-04-01,2022-03-01,12.0,22.0,11.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Infiniti | Q70,Infiniti,Infiniti,Q70,Infiniti | Q70,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Infiniti | QX30,Infiniti,Infiniti,QX30,Infiniti | QX30,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Infiniti | QX50,Infiniti,Infiniti,QX50,Infiniti | QX50,Camiones ligeros,SUV's,857,857,2021-01-01,2025-12-01,60.0,141.0,168.0,122.0,154.0,272.0,1.0,Completa (vende ene-21 y dic-25)
+Infiniti | QX55,Infiniti,Infiniti,QX55,Infiniti | QX55,Camiones ligeros,SUV's,723,723,2022-07-01,2025-12-01,42.0,0.0,134.0,175.0,180.0,234.0,1.0,Entra después de 2021
+Infiniti | QX60,Infiniti,Infiniti,QX60,Infiniti | QX60,Camiones ligeros,SUV's,2263,0,2021-01-01,2025-12-01,59.0,266.0,419.0,541.0,605.0,432.0,0.0,Completa (vende ene-21 y dic-25)
+Infiniti | QX70,Infiniti,Infiniti,QX70,Infiniti | QX70,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Infiniti | QX80,Infiniti,Infiniti,QX80,Infiniti | QX80,Camiones ligeros,SUV's,839,0,2021-01-01,2025-12-01,60.0,139.0,115.0,150.0,172.0,263.0,0.0,Completa (vende ene-21 y dic-25)
+Isuzu | ELF 200,Isuzu,Isuzu,ELF 200,Isuzu | ELF 200,Camiones ligeros,Pick Ups,1928,0,2021-01-01,2025-12-01,59.0,229.0,308.0,295.0,556.0,540.0,0.0,Completa (vende ene-21 y dic-25)
+Isuzu | ELF 300,Isuzu,Isuzu,ELF 300,Isuzu | ELF 300,Camiones ligeros,Pick Ups,4183,0,2021-01-01,2025-12-01,60.0,485.0,814.0,719.0,1175.0,990.0,0.0,Completa (vende ene-21 y dic-25)
+Isuzu | ELF 350,Isuzu,Isuzu,ELF 350,Isuzu | ELF 350,Camiones ligeros,Pick Ups,331,0,2025-01-01,2025-12-01,12.0,0.0,0.0,0.0,0.0,331.0,0.0,Entra después de 2021
+Isuzu | ELF100,Isuzu,Isuzu,ELF100,Isuzu | ELF100,Camiones ligeros,Pick Ups,2610,0,2021-01-01,2025-12-01,60.0,331.0,463.0,454.0,735.0,627.0,0.0,Completa (vende ene-21 y dic-25)
+JAC | E 10X,JAC,JAC,E 10X,JAC | E 10X,Automóviles,Compactos,4336,4336,2021-11-01,2025-12-01,50.0,64.0,840.0,1862.0,1071.0,499.0,1.0,Presente 2021 y 2025 (meses parciales)
+JAC | E 30x,JAC,JAC,E 30x,JAC | E 30x,Automóviles,Subcompactos,346,346,2024-07-01,2025-12-01,18.0,0.0,0.0,0.0,172.0,174.0,1.0,Entra después de 2021
+JAC | E Frison T8,JAC,JAC,E Frison T8,JAC | E Frison T8,Camiones ligeros,Pick Ups,76,76,2024-05-01,2025-10-01,8.0,0.0,0.0,0.0,20.0,56.0,1.0,Entra después de 2021
+JAC | E J4,JAC,JAC,E J4,JAC | E J4,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+JAC | E J7,JAC,JAC,E J7,JAC | E J7,Automóviles,Compactos,580,580,2021-01-01,2025-12-01,45.0,93.0,221.0,124.0,79.0,63.0,1.0,Completa (vende ene-21 y dic-25)
+JAC | E SUNRAY,JAC,JAC,E SUNRAY,JAC | E SUNRAY,Camiones ligeros,Minivans,2051,2051,2021-02-01,2025-09-01,38.0,20.0,50.0,553.0,1415.0,13.0,1.0,Presente 2021 y 2025 (meses parciales)
+JAC | E Sei 1,JAC,JAC,E Sei 1,JAC | E Sei 1,Camiones ligeros,SUV's,47,47,2021-01-01,2022-04-01,11.0,45.0,2.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+JAC | E Sei 2,JAC,JAC,E Sei 2,JAC | E Sei 2,Camiones ligeros,SUV's,26,26,2021-01-01,2021-10-01,9.0,26.0,0.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+JAC | E Sei 4,JAC,JAC,E Sei 4,JAC | E Sei 4,Camiones ligeros,SUV's,107,107,2021-02-01,2025-04-01,18.0,41.0,54.0,0.0,2.0,10.0,1.0,Presente 2021 y 2025 (meses parciales)
+JAC | E Sunray City,JAC,JAC,E Sunray City,JAC | E Sunray City,Camiones ligeros,Minivans,29,29,2022-12-01,2024-12-01,15.0,0.0,3.0,15.0,11.0,0.0,1.0,Sale antes de 2025
+JAC | E X350,JAC,JAC,E X350,JAC | E X350,Camiones ligeros,Pick Ups,107,107,2021-02-01,2025-07-01,24.0,5.0,12.0,82.0,7.0,1.0,1.0,Presente 2021 y 2025 (meses parciales)
+JAC | ESei4 Pro,JAC,JAC,ESei4 Pro,JAC | ESei4 Pro,Camiones ligeros,SUV's,625,625,2022-06-01,2025-12-01,39.0,0.0,334.0,162.0,68.0,61.0,1.0,Entra después de 2021
+JAC | EX450,JAC,JAC,EX450,JAC | EX450,Camiones ligeros,Pick Ups,326,326,2023-09-01,2025-12-01,17.0,0.0,0.0,12.0,109.0,205.0,1.0,Entra después de 2021
+JAC | Frison,JAC,JAC,Frison,JAC | Frison,Camiones ligeros,Pick Ups,34885,34885,2021-01-01,2025-12-01,60.0,2532.0,6140.0,7506.0,9097.0,9610.0,1.0,Completa (vende ene-21 y dic-25)
+JAC | GML X150 EV,JAC,JAC,GML X150 EV,JAC | GML X150 EV,Camiones ligeros,Pick Ups,308,308,2021-01-01,2022-03-01,11.0,229.0,79.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+JAC | J4,JAC,JAC,J4,JAC | J4,Automóviles,Subcompactos,63,63,2021-01-01,2021-12-01,11.0,63.0,0.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+JAC | J7,JAC,JAC,J7,JAC | J7,Automóviles,Compactos,4820,4820,2021-01-01,2025-11-01,59.0,1304.0,1500.0,887.0,868.0,261.0,1.0,Presente 2021 y 2025 (meses parciales)
+JAC | JAC2,JAC,JAC,JAC2,JAC | JAC2,Camiones ligeros,SUV's,3831,3831,2024-07-01,2025-12-01,18.0,0.0,0.0,0.0,1145.0,2686.0,1.0,Entra después de 2021
+JAC | JAC4,JAC,JAC,JAC4,JAC | JAC4,Camiones ligeros,SUV's,4167,4167,2024-07-01,2025-12-01,18.0,0.0,0.0,0.0,1481.0,2686.0,1.0,Entra después de 2021
+JAC | JAC6,JAC,JAC,JAC6,JAC | JAC6,Camiones ligeros,SUV's,710,710,2024-08-01,2025-12-01,17.0,0.0,0.0,0.0,139.0,571.0,1.0,Entra después de 2021
+JAC | JAC8,JAC,JAC,JAC8,JAC | JAC8,Camiones ligeros,SUV's,3025,3025,2024-08-01,2025-12-01,17.0,0.0,0.0,0.0,253.0,2772.0,1.0,Entra después de 2021
+JAC | SEI7 PRO,JAC,JAC,SEI7 PRO,JAC | SEI7 PRO,Camiones ligeros,SUV's,2332,2332,2021-01-01,2025-11-01,56.0,458.0,728.0,559.0,487.0,100.0,1.0,Presente 2021 y 2025 (meses parciales)
+JAC | SUNRAY,JAC,JAC,SUNRAY,JAC | SUNRAY,Camiones ligeros,Minivans,7502,7502,2021-01-01,2025-12-01,60.0,198.0,1577.0,1822.0,1861.0,2044.0,1.0,Completa (vende ene-21 y dic-25)
+JAC | Sei2,JAC,JAC,Sei2,JAC | Sei2,Camiones ligeros,SUV's,7891,7891,2021-01-01,2025-12-01,60.0,1288.0,1257.0,2325.0,2591.0,430.0,1.0,Completa (vende ene-21 y dic-25)
+JAC | Sei3,JAC,JAC,Sei3,JAC | Sei3,Camiones ligeros,SUV's,2082,2082,2021-01-01,2024-07-01,40.0,711.0,776.0,587.0,8.0,0.0,1.0,Sale antes de 2025
+JAC | Sei4,JAC,JAC,Sei4,JAC | Sei4,Camiones ligeros,SUV's,619,619,2021-01-01,2021-10-01,10.0,619.0,0.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+JAC | Sei4 Pro,JAC,JAC,Sei4 Pro,JAC | Sei4 Pro,Camiones ligeros,SUV's,6020,6020,2021-11-01,2025-12-01,50.0,105.0,1477.0,2438.0,1921.0,79.0,1.0,Presente 2021 y 2025 (meses parciales)
+JAC | Sei6 Pro,JAC,JAC,Sei6 Pro,JAC | Sei6 Pro,Camiones ligeros,SUV's,1644,1644,2022-09-01,2025-11-01,38.0,0.0,300.0,1030.0,281.0,33.0,1.0,Entra después de 2021
+JAC | Sei7,JAC,JAC,Sei7,JAC | Sei7,Camiones ligeros,SUV's,140,140,2021-01-01,2024-10-01,9.0,50.0,0.0,68.0,22.0,0.0,1.0,Sale antes de 2025
+JAC | Sunray City,JAC,JAC,Sunray City,JAC | Sunray City,Camiones ligeros,Minivans,225,225,2025-07-01,2025-12-01,5.0,0.0,0.0,0.0,0.0,225.0,1.0,Entra después de 2021
+JAC | Traveler,JAC,JAC,Traveler,JAC | Traveler,Automóviles,Compactos,168,168,2025-05-01,2025-12-01,8.0,0.0,0.0,0.0,0.0,168.0,1.0,Entra después de 2021
+JAC | X 200,JAC,JAC,X 200,JAC | X 200,Camiones ligeros,Pick Ups,2446,2446,2021-01-01,2025-12-01,60.0,262.0,638.0,490.0,557.0,499.0,1.0,Completa (vende ene-21 y dic-25)
+JAC | X250,JAC,JAC,X250,JAC | X250,Camiones ligeros,Pick Ups,335,335,2021-05-01,2025-07-01,44.0,33.0,121.0,104.0,64.0,13.0,1.0,Presente 2021 y 2025 (meses parciales)
+JAC | X350,JAC,JAC,X350,JAC | X350,Camiones ligeros,Pick Ups,3029,3029,2021-05-01,2025-12-01,56.0,57.0,248.0,441.0,1097.0,1186.0,1.0,Presente 2021 y 2025 (meses parciales)
+JETOUR | Dashing,JETOUR,Chery,Dashing,JETOUR | Dashing,Camiones ligeros,SUV's,1653,0,2023-08-01,2025-02-01,19.0,0.0,0.0,524.0,1038.0,91.0,0.0,Entra después de 2021
+JETOUR | T2,JETOUR,Chery,T2,JETOUR | T2,Camiones ligeros,SUV's,314,0,2024-05-01,2025-01-01,8.0,0.0,0.0,0.0,313.0,1.0,0.0,Entra después de 2021
+JETOUR | X70,JETOUR,Chery,X70,JETOUR | X70,Camiones ligeros,SUV's,1691,0,2023-06-01,2025-02-01,21.0,0.0,0.0,636.0,998.0,57.0,0.0,Entra después de 2021
+JETOUR | X70 Plus,JETOUR,Chery,X70 Plus,JETOUR | X70 Plus,Camiones ligeros,SUV's,1311,0,2023-06-01,2025-02-01,21.0,0.0,0.0,466.0,799.0,46.0,0.0,Entra después de 2021
+Jaguar | E-Pace,Jaguar,Jaguar,E-Pace,Jaguar | E-Pace,Automóviles,De Lujo,29,0,2021-04-01,2022-08-01,14.0,20.0,9.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Jaguar | F-Pace,Jaguar,Jaguar,F-Pace,Jaguar | F-Pace,Automóviles,De Lujo,209,0,2021-01-01,2025-03-01,49.0,44.0,53.0,51.0,56.0,5.0,0.0,Presente 2021 y 2025 (meses parciales)
+Jaguar | F-Type,Jaguar,Jaguar,F-Type,Jaguar | F-Type,Automóviles,Deportivos,112,0,2021-02-01,2024-05-01,38.0,31.0,36.0,33.0,12.0,0.0,0.0,Sale antes de 2025
+Jaguar | I-Pace,Jaguar,Jaguar,I-Pace,Jaguar | I-Pace,Automóviles,De Lujo,15,0,2021-03-01,2023-12-01,9.0,11.0,2.0,2.0,0.0,0.0,0.0,Sale antes de 2025
+Jaguar | XE,Jaguar,Jaguar,XE,Jaguar | XE,Automóviles,De Lujo,9,0,2021-01-01,2021-05-01,5.0,9.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Jaguar | XF,Jaguar,Jaguar,XF,Jaguar | XF,Automóviles,De Lujo,3,0,2021-02-01,2021-04-01,2.0,3.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Jaguar | XJ,Jaguar,Jaguar,XJ,Jaguar | XJ,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Jetour Soueast | Dashing,Jetour Soueast,Jetour Soueast,Dashing,Jetour Soueast | Dashing,Camiones ligeros,SUV's,351,0,2025-03-01,2025-12-01,10.0,0.0,0.0,0.0,0.0,351.0,0.0,Entra después de 2021
+Jetour Soueast | S06 i-DM,Jetour Soueast,Jetour Soueast,S06 i-DM,Jetour Soueast | S06 i-DM,Camiones ligeros,SUV's,185,0,2025-06-01,2025-12-01,7.0,0.0,0.0,0.0,0.0,185.0,0.0,Entra después de 2021
+Jetour Soueast | S07,Jetour Soueast,Jetour Soueast,S07,Jetour Soueast | S07,Camiones ligeros,SUV's,195,0,2025-06-01,2025-12-01,7.0,0.0,0.0,0.0,0.0,195.0,0.0,Entra después de 2021
+Jetour Soueast | S09,Jetour Soueast,Jetour Soueast,S09,Jetour Soueast | S09,Camiones ligeros,SUV's,80,0,2025-06-01,2025-12-01,7.0,0.0,0.0,0.0,0.0,80.0,0.0,Entra después de 2021
+Jetour Soueast | T1,Jetour Soueast,Jetour Soueast,T1,Jetour Soueast | T1,Camiones ligeros,SUV's,301,0,2025-07-01,2025-12-01,6.0,0.0,0.0,0.0,0.0,301.0,0.0,Entra después de 2021
+Jetour Soueast | T1 i-DM,Jetour Soueast,Jetour Soueast,T1 i-DM,Jetour Soueast | T1 i-DM,Camiones ligeros,SUV's,71,0,2025-11-01,2025-12-01,2.0,0.0,0.0,0.0,0.0,71.0,0.0,Entra después de 2021
+Jetour Soueast | T2,Jetour Soueast,Jetour Soueast,T2,Jetour Soueast | T2,Camiones ligeros,SUV's,556,0,2025-03-01,2025-12-01,10.0,0.0,0.0,0.0,0.0,556.0,0.0,Entra después de 2021
+Jetour Soueast | T2 i-DM,Jetour Soueast,Jetour Soueast,T2 i-DM,Jetour Soueast | T2 i-DM,Camiones ligeros,SUV's,626,0,2025-06-01,2025-12-01,7.0,0.0,0.0,0.0,0.0,626.0,0.0,Entra después de 2021
+Jetour Soueast | X70,Jetour Soueast,Jetour Soueast,X70,Jetour Soueast | X70,Camiones ligeros,SUV's,193,0,2025-03-01,2025-12-01,10.0,0.0,0.0,0.0,0.0,193.0,0.0,Entra después de 2021
+Jetour Soueast | X70 Plus,Jetour Soueast,Jetour Soueast,X70 Plus,Jetour Soueast | X70 Plus,Camiones ligeros,SUV's,121,0,2025-03-01,2025-12-01,10.0,0.0,0.0,0.0,0.0,121.0,0.0,Entra después de 2021
+KIA | EV6,KIA,KIA,EV6,KIA | EV6,Camiones ligeros,SUV's,233,0,2023-12-01,2025-12-01,25.0,0.0,0.0,8.0,123.0,102.0,0.0,Entra después de 2021
+KIA | Forte,KIA,KIA,Forte,KIA Forte → K4 Sedán,Automóviles,Compactos,43851,43851,2021-01-01,2025-04-01,52.0,14380.0,9953.0,11115.0,8366.0,37.0,1.0,Presente 2021 y 2025 (meses parciales)
+KIA | Forte Hatchback,KIA,KIA,Forte Hatchback,KIA Forte HB → K4 HB,Automóviles,Compactos,4138,142,2021-01-01,2025-02-01,49.0,1638.0,1550.0,697.0,250.0,3.0,0.0343,Presente 2021 y 2025 (meses parciales)
+KIA | K4 Hatchback,KIA,KIA,K4 Hatchback,KIA Forte HB → K4 HB,Automóviles,Compactos,744,744,2025-08-01,2025-12-01,5.0,0.0,0.0,0.0,0.0,744.0,1.0,Entra después de 2021
+KIA | K4 Sedán,KIA,KIA,K4 Sedán,KIA Forte → K4 Sedán,Automóviles,Compactos,18336,18336,2024-09-01,2025-12-01,16.0,0.0,0.0,0.0,4317.0,14019.0,1.0,Entra después de 2021
+KIA | KIA K3 Hatchback,KIA,KIA,KIA K3 Hatchback,KIA Río HB → K3 HB,Automóviles,Subcompactos,20937,20937,2024-01-01,2025-12-01,24.0,0.0,0.0,0.0,10913.0,10024.0,1.0,Entra después de 2021
+KIA | KIA K3 Sedán,KIA,KIA,KIA K3 Sedán,KIA Río Sedan → K3 Sedán,Automóviles,Subcompactos,95010,95010,2023-10-01,2025-12-01,27.0,0.0,0.0,7743.0,40716.0,46551.0,1.0,Entra después de 2021
+KIA | KIA Niro,KIA,KIA,KIA Niro,KIA | KIA Niro,Camiones ligeros,SUV's,6023,0,2021-01-01,2025-12-01,60.0,1010.0,1345.0,1634.0,1146.0,888.0,0.0,Completa (vende ene-21 y dic-25)
+KIA | KIA Río Sedan,KIA,KIA,KIA Río Sedan,KIA Río Sedan → K3 Sedán,Automóviles,Subcompactos,90577,90577,2021-01-01,2024-08-01,43.0,25369.0,36433.0,28534.0,241.0,0.0,1.0,Sale antes de 2025
+KIA | KIA Óptima,KIA,KIA,KIA Óptima,KIA | KIA Óptima,Automóviles,De Lujo,53,0,2021-01-01,2021-02-01,2.0,53.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+KIA | Kia Río Hatchback,KIA,KIA,Kia Río Hatchback,KIA Río HB → K3 HB,Automóviles,Subcompactos,36894,36894,2021-01-01,2024-09-01,45.0,9880.0,14525.0,11956.0,533.0,0.0,1.0,Sale antes de 2025
+KIA | SPORTAGE,KIA,KIA,SPORTAGE,KIA | SPORTAGE,Camiones ligeros,SUV's,28816,0,2021-01-01,2025-12-01,51.0,8372.0,1975.0,6855.0,6474.0,5140.0,0.0,Completa (vende ene-21 y dic-25)
+KIA | Sedona,KIA,KIA,Sedona,KIA | Sedona,Camiones ligeros,Minivans,489,0,2021-01-01,2021-09-01,9.0,489.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+KIA | Seltos,KIA,KIA,Seltos,KIA | Seltos,Camiones ligeros,SUV's,84164,0,2021-01-01,2025-12-01,60.0,14080.0,17137.0,19975.0,17128.0,15844.0,0.0,Completa (vende ene-21 y dic-25)
+KIA | Sonet,KIA,KIA,Sonet,KIA | Sonet,Camiones ligeros,SUV's,23693,0,2024-03-01,2025-12-01,22.0,0.0,0.0,0.0,9996.0,13697.0,0.0,Entra después de 2021
+KIA | Sorento,KIA,KIA,Sorento,KIA | Sorento,Camiones ligeros,SUV's,10475,0,2021-01-01,2025-12-01,60.0,2071.0,2115.0,2308.0,2250.0,1731.0,0.0,Completa (vende ene-21 y dic-25)
+KIA | Soul,KIA,KIA,Soul,KIA | Soul,Camiones ligeros,SUV's,12369,0,2021-01-01,2025-04-01,52.0,4560.0,4030.0,2619.0,1132.0,28.0,0.0,Presente 2021 y 2025 (meses parciales)
+KIA | Sportage HEV,KIA,KIA,Sportage HEV,KIA | Sportage HEV,Camiones ligeros,SUV's,2365,0,2024-03-01,2025-12-01,22.0,0.0,0.0,0.0,372.0,1993.0,0.0,Entra después de 2021
+KIA | Stinger,KIA,KIA,Stinger,KIA | Stinger,Automóviles,De Lujo,261,0,2021-01-01,2023-11-01,32.0,138.0,77.0,46.0,0.0,0.0,0.0,Sale antes de 2025
+KIA | Telluride,KIA,KIA,Telluride,KIA | Telluride,Camiones ligeros,SUV's,798,0,2024-04-01,2025-12-01,21.0,0.0,0.0,0.0,427.0,371.0,0.0,Entra después de 2021
+KIA | Tucson,KIA,KIA,Tucson,KIA | Tucson,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Land Rover | Defender,Land Rover,Land Rover,Defender,Land Rover | Defender,Camiones ligeros,SUV's,2173,0,2021-01-01,2025-12-01,60.0,299.0,355.0,545.0,482.0,492.0,0.0,Completa (vende ene-21 y dic-25)
+Land Rover | Discovery,Land Rover,Land Rover,Discovery,Land Rover | Discovery,Automóviles,De Lujo,24,0,2021-02-01,2022-09-01,14.0,15.0,9.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Land Rover | Discovery Sport,Land Rover,Land Rover,Discovery Sport,Land Rover | Discovery Sport,Automóviles,De Lujo,296,0,2021-01-01,2025-12-01,53.0,44.0,75.0,58.0,60.0,59.0,0.0,Completa (vende ene-21 y dic-25)
+Land Rover | Range Rover,Land Rover,Land Rover,Range Rover,Land Rover | Range Rover,Automóviles,De Lujo,641,0,2021-01-01,2025-12-01,55.0,34.0,57.0,208.0,182.0,160.0,0.0,Completa (vende ene-21 y dic-25)
+Land Rover | Range Rover Evoque,Land Rover,Land Rover,Range Rover Evoque,Land Rover | Range Rover Evoque,Automóviles,De Lujo,1674,0,2021-01-01,2025-12-01,55.0,287.0,280.0,326.0,387.0,394.0,0.0,Completa (vende ene-21 y dic-25)
+Land Rover | Range Rover Sport,Land Rover,Land Rover,Range Rover Sport,Land Rover | Range Rover Sport,Camiones ligeros,SUV's,2155,0,2021-01-01,2025-12-01,60.0,238.0,224.0,388.0,579.0,726.0,0.0,Completa (vende ene-21 y dic-25)
+Land Rover | Range Rover Velar,Land Rover,Land Rover,Range Rover Velar,Land Rover | Range Rover Velar,Automóviles,De Lujo,667,0,2021-01-01,2025-12-01,56.0,90.0,83.0,238.0,120.0,136.0,0.0,Completa (vende ene-21 y dic-25)
+Lexus | ES,Lexus,Lexus,ES,Lexus | ES,Automóviles,De Lujo,1161,0,2021-12-01,2025-12-01,49.0,52.0,485.0,273.0,197.0,154.0,0.0,Presente 2021 y 2025 (meses parciales)
+Lexus | GX,Lexus,Lexus,GX,Lexus | GX,Camiones ligeros,SUV's,229,0,2025-03-01,2025-12-01,10.0,0.0,0.0,0.0,0.0,229.0,0.0,Entra después de 2021
+Lexus | IS,Lexus,Lexus,IS,Lexus | IS,Automóviles,De Lujo,319,0,2022-11-01,2025-11-01,34.0,0.0,42.0,200.0,43.0,34.0,0.0,Entra después de 2021
+Lexus | LC,Lexus,Lexus,LC,Lexus | LC,Automóviles,De Lujo,38,0,2023-08-01,2025-12-01,21.0,0.0,0.0,11.0,13.0,14.0,0.0,Entra después de 2021
+Lexus | LS,Lexus,Lexus,LS,Lexus | LS,Automóviles,De Lujo,27,0,2021-12-01,2025-06-01,12.0,3.0,19.0,2.0,2.0,1.0,0.0,Presente 2021 y 2025 (meses parciales)
+Lexus | LX,Lexus,Lexus,LX,Lexus | LX,Camiones ligeros,SUV's,729,0,2022-02-01,2025-12-01,44.0,0.0,178.0,210.0,135.0,206.0,0.0,Entra después de 2021
+Lexus | NX,Lexus,Lexus,NX,Lexus | NX,Camiones ligeros,SUV's,3625,0,2022-05-01,2025-12-01,44.0,0.0,784.0,908.0,989.0,944.0,0.0,Entra después de 2021
+Lexus | RX,Lexus,Lexus,RX,Lexus | RX,Camiones ligeros,SUV's,2048,0,2022-12-01,2025-12-01,37.0,0.0,3.0,643.0,817.0,585.0,0.0,Entra después de 2021
+Lexus | TX,Lexus,Lexus,TX,Lexus | TX,Camiones ligeros,SUV's,423,0,2023-11-01,2025-12-01,23.0,0.0,0.0,39.0,153.0,231.0,0.0,Entra después de 2021
+Lexus | UX,Lexus,Lexus,UX,Lexus | UX,Camiones ligeros,SUV's,1380,0,2022-09-01,2025-12-01,40.0,0.0,189.0,395.0,368.0,428.0,0.0,Entra después de 2021
+Lincoln | AVIATOR,Lincoln,Lincoln,AVIATOR,Lincoln | AVIATOR,Camiones ligeros,SUV's,838,0,2021-01-01,2025-12-01,58.0,158.0,198.0,166.0,145.0,171.0,0.0,Completa (vende ene-21 y dic-25)
+Lincoln | Aviator Grand Touring,Lincoln,Lincoln,Aviator Grand Touring,Lincoln | Aviator Grand Touring,Camiones ligeros,SUV's,235,0,2021-01-01,2025-06-01,43.0,65.0,60.0,68.0,20.0,22.0,0.0,Presente 2021 y 2025 (meses parciales)
+Lincoln | Corsair,Lincoln,Lincoln,Corsair,Lincoln | Corsair,Camiones ligeros,SUV's,1937,0,2021-01-01,2025-12-01,60.0,245.0,400.0,361.0,513.0,418.0,0.0,Completa (vende ene-21 y dic-25)
+Lincoln | NAUTILUS,Lincoln,Lincoln,NAUTILUS,Lincoln | NAUTILUS,Automóviles,De Lujo,2776,0,2021-01-01,2025-12-01,60.0,175.0,363.0,316.0,905.0,1017.0,0.0,Completa (vende ene-21 y dic-25)
+Lincoln | Navigator,Lincoln,Lincoln,Navigator,Lincoln | Navigator,Camiones ligeros,Minivans,1709,0,2021-01-01,2025-12-01,60.0,329.0,312.0,363.0,267.0,438.0,0.0,Completa (vende ene-21 y dic-25)
+MG Motor | CYBERSTER,MG Motor,MG Motor,CYBERSTER,MG Motor | CYBERSTER,Automóviles,Deportivos,68,0,2025-05-01,2025-12-01,8.0,0.0,0.0,0.0,0.0,68.0,0.0,Entra después de 2021
+MG Motor | GT,MG Motor,MG Motor,GT,MG Motor | GT,Automóviles,Compactos,20047,0,2022-03-01,2025-10-01,42.0,0.0,7658.0,6749.0,3055.0,2585.0,0.0,Entra después de 2021
+MG Motor | HS,MG Motor,MG Motor,HS,MG Motor | HS,Camiones ligeros,SUV's,13746,0,2021-01-01,2025-12-01,60.0,1941.0,4866.0,3616.0,1866.0,1457.0,0.0,Completa (vende ene-21 y dic-25)
+MG Motor | HSHEV,MG Motor,MG Motor,HSHEV,MG Motor | HSHEV,Camiones ligeros,SUV's,185,0,2025-08-01,2025-12-01,5.0,0.0,0.0,0.0,0.0,185.0,0.0,Entra después de 2021
+MG Motor | IMLS7,MG Motor,MG Motor,IMLS7,MG Motor | IMLS7,Camiones ligeros,SUV's,241,0,2025-05-01,2025-12-01,8.0,0.0,0.0,0.0,0.0,241.0,0.0,Entra después de 2021
+MG Motor | MG One,MG Motor,MG Motor,MG One,MG Motor | MG One,Camiones ligeros,SUV's,9707,0,2023-08-01,2025-12-01,29.0,0.0,0.0,2119.0,2878.0,4710.0,0.0,Entra después de 2021
+MG Motor | MG3,MG Motor,MG Motor,MG3,MG Motor | MG3,Automóviles,Subcompactos,20973,0,2024-05-01,2025-12-01,20.0,0.0,0.0,0.0,11243.0,9730.0,0.0,Entra después de 2021
+MG Motor | MG3HEV,MG Motor,MG Motor,MG3HEV,MG Motor | MG3HEV,Automóviles,Subcompactos,1588,0,2024-06-01,2025-12-01,19.0,0.0,0.0,0.0,927.0,661.0,0.0,Entra después de 2021
+MG Motor | MG4,MG Motor,MG Motor,MG4,MG Motor | MG4,Automóviles,Subcompactos,876,0,2024-04-01,2025-12-01,21.0,0.0,0.0,0.0,531.0,345.0,0.0,Entra después de 2021
+MG Motor | MG5,MG Motor,MG Motor,MG5,MG Motor | MG5,Automóviles,Compactos,111544,0,2021-01-01,2025-12-01,60.0,7291.0,23148.0,33205.0,26768.0,21132.0,0.0,Completa (vende ene-21 y dic-25)
+MG Motor | MG7,MG Motor,MG Motor,MG7,MG Motor | MG7,Automóviles,De Lujo,489,0,2024-11-01,2025-12-01,14.0,0.0,0.0,0.0,128.0,361.0,0.0,Entra después de 2021
+MG Motor | RX5,MG Motor,MG Motor,RX5,MG Motor | RX5,Camiones ligeros,SUV's,11681,0,2023-04-01,2025-12-01,33.0,0.0,0.0,3977.0,3695.0,4009.0,0.0,Entra después de 2021
+MG Motor | RX8,MG Motor,MG Motor,RX8,MG Motor | RX8,Camiones ligeros,SUV's,4681,0,2021-09-01,2025-12-01,52.0,368.0,1390.0,1599.0,907.0,417.0,0.0,Presente 2021 y 2025 (meses parciales)
+MG Motor | RX9,MG Motor,MG Motor,RX9,MG Motor | RX9,Camiones ligeros,SUV's,394,0,2024-11-01,2025-12-01,14.0,0.0,0.0,0.0,113.0,281.0,0.0,Entra después de 2021
+MG Motor | ZS,MG Motor,MG Motor,ZS,MG Motor | ZS,Camiones ligeros,SUV's,35336,0,2021-01-01,2025-12-01,60.0,6758.0,11050.0,8561.0,7176.0,1791.0,0.0,Completa (vende ene-21 y dic-25)
+MG Motor | ZSEV,MG Motor,MG Motor,ZSEV,MG Motor | ZSEV,Camiones ligeros,SUV's,440,0,2023-11-01,2025-12-01,26.0,0.0,0.0,55.0,262.0,123.0,0.0,Entra después de 2021
+MG Motor | ZSHEV,MG Motor,MG Motor,ZSHEV,MG Motor | ZSHEV,Camiones ligeros,SUV's,399,0,2025-04-01,2025-12-01,9.0,0.0,0.0,0.0,0.0,399.0,0.0,Entra después de 2021
+MG Motor | eHS,MG Motor,MG Motor,eHS,MG Motor | eHS,Camiones ligeros,SUV's,1187,0,2023-04-01,2025-12-01,33.0,0.0,0.0,247.0,619.0,321.0,0.0,Entra después de 2021
+MOTORNATION | BAIC BJ20,MOTORNATION,MOTORNATION,BAIC BJ20,MOTORNATION | BAIC BJ20,Camiones ligeros,SUV's,25,25,2021-01-01,2021-09-01,7.0,25.0,0.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+MOTORNATION | BAIC BJ40,MOTORNATION,MOTORNATION,BAIC BJ40,MOTORNATION | BAIC BJ40,Camiones ligeros,SUV's,181,0,2021-01-01,2025-09-01,47.0,65.0,53.0,29.0,14.0,20.0,0.0,Presente 2021 y 2025 (meses parciales)
+MOTORNATION | BAIC D20,MOTORNATION,MOTORNATION,BAIC D20,MOTORNATION | BAIC D20,Automóviles,Subcompactos,61,61,2021-01-01,2024-01-01,14.0,38.0,5.0,5.0,13.0,0.0,1.0,Sale antes de 2025
+MOTORNATION | BAIC EU5,MOTORNATION,MOTORNATION,BAIC EU5,MOTORNATION | BAIC EU5,Automóviles,Compactos,54,0,2024-11-01,2025-11-01,10.0,0.0,0.0,0.0,6.0,48.0,0.0,Entra después de 2021
+MOTORNATION | BAIC M50S,MOTORNATION,MOTORNATION,BAIC M50S,MOTORNATION | BAIC M50S,Camiones ligeros,Minivans,270,0,2021-01-01,2023-03-01,20.0,243.0,26.0,1.0,0.0,0.0,0.0,Sale antes de 2025
+MOTORNATION | BAIC U5,MOTORNATION,MOTORNATION,BAIC U5,MOTORNATION | BAIC U5,Automóviles,Compactos,1061,0,2024-02-01,2025-12-01,23.0,0.0,0.0,0.0,761.0,300.0,0.0,Entra después de 2021
+MOTORNATION | BAIC X25,MOTORNATION,MOTORNATION,BAIC X25,MOTORNATION | BAIC X25,Automóviles,Subcompactos,38,38,2021-01-01,2023-01-01,15.0,32.0,4.0,2.0,0.0,0.0,1.0,Sale antes de 2025
+MOTORNATION | BAIC X30,MOTORNATION,MOTORNATION,BAIC X30,MOTORNATION | BAIC X30,Camiones ligeros,SUV's,355,0,2021-01-01,2022-10-01,12.0,352.0,3.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+MOTORNATION | BAIC X35,MOTORNATION,MOTORNATION,BAIC X35,MOTORNATION | BAIC X35,Camiones ligeros,SUV's,2983,0,2021-01-01,2025-12-01,60.0,290.0,458.0,1183.0,650.0,402.0,0.0,Completa (vende ene-21 y dic-25)
+MOTORNATION | BAIC X55,MOTORNATION,MOTORNATION,BAIC X55,MOTORNATION | BAIC X55,Camiones ligeros,SUV's,469,0,2023-06-01,2025-12-01,31.0,0.0,0.0,114.0,157.0,198.0,0.0,Entra después de 2021
+MOTORNATION | BAIC X65,MOTORNATION,MOTORNATION,BAIC X65,MOTORNATION | BAIC X65,Camiones ligeros,SUV's,59,0,2021-01-01,2022-04-01,10.0,57.0,2.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+MOTORNATION | CHANGAN ALSVIN,MOTORNATION,MOTORNATION,CHANGAN ALSVIN,MOTORNATION | CHANGAN ALSVIN,Automóviles,Subcompactos,6692,0,2021-06-01,2025-11-01,53.0,456.0,2192.0,2443.0,1533.0,68.0,0.0,Presente 2021 y 2025 (meses parciales)
+MOTORNATION | CHANGAN CS35PLUS,MOTORNATION,MOTORNATION,CHANGAN CS35PLUS,MOTORNATION | CHANGAN CS35PLUS,Camiones ligeros,SUV's,6302,0,2021-09-01,2025-12-01,52.0,212.0,1816.0,2232.0,1886.0,156.0,0.0,Presente 2021 y 2025 (meses parciales)
+MOTORNATION | CHANGAN CS55PLUS,MOTORNATION,MOTORNATION,CHANGAN CS55PLUS,MOTORNATION | CHANGAN CS55PLUS,Camiones ligeros,SUV's,4699,0,2022-03-01,2025-12-01,46.0,0.0,1172.0,2207.0,1232.0,88.0,0.0,Entra después de 2021
+MOTORNATION | CHANGAN CS75PLUS,MOTORNATION,MOTORNATION,CHANGAN CS75PLUS,MOTORNATION | CHANGAN CS75PLUS,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+MOTORNATION | CHANGAN HUNTER,MOTORNATION,MOTORNATION,CHANGAN HUNTER,MOTORNATION | CHANGAN HUNTER,Camiones ligeros,Pick Ups,717,0,2024-03-01,2025-12-01,20.0,0.0,0.0,0.0,683.0,34.0,0.0,Entra después de 2021
+MOTORNATION | CHANGAN UNI-K,MOTORNATION,MOTORNATION,CHANGAN UNI-K,MOTORNATION | CHANGAN UNI-K,Camiones ligeros,SUV's,1628,0,2023-07-01,2025-12-01,30.0,0.0,0.0,430.0,1023.0,175.0,0.0,Entra después de 2021
+MOTORNATION | CHANGAN UNI-T,MOTORNATION,MOTORNATION,CHANGAN UNI-T,MOTORNATION | CHANGAN UNI-T,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+MOTORNATION | DFSK 500,MOTORNATION,MOTORNATION,DFSK 500,MOTORNATION | DFSK 500,Camiones ligeros,SUV's,124,0,2024-01-01,2025-11-01,22.0,0.0,0.0,0.0,72.0,52.0,0.0,Entra después de 2021
+MOTORNATION | DFSK 600,MOTORNATION,MOTORNATION,DFSK 600,MOTORNATION | DFSK 600,Camiones ligeros,SUV's,202,0,2024-01-01,2025-11-01,22.0,0.0,0.0,0.0,76.0,126.0,0.0,Entra después de 2021
+MOTORNATION | DFSK E5,MOTORNATION,MOTORNATION,DFSK E5,MOTORNATION | DFSK E5,Camiones ligeros,SUV's,444,0,2024-01-01,2025-12-01,24.0,0.0,0.0,0.0,274.0,170.0,0.0,Entra después de 2021
+MOTORNATION | DFSK EC35,MOTORNATION,MOTORNATION,DFSK EC35,MOTORNATION | DFSK EC35,Camiones ligeros,Minivans,53,0,2024-03-01,2025-11-01,18.0,0.0,0.0,0.0,13.0,40.0,0.0,Entra después de 2021
+MOTORNATION | GLORY 500,MOTORNATION,MOTORNATION,GLORY 500,MOTORNATION | GLORY 500,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+MOTORNATION | JMC EV-BLACK,MOTORNATION,MOTORNATION,JMC EV-BLACK,MOTORNATION | JMC EV-BLACK,Automóviles,Subcompactos,59,0,2023-07-01,2025-10-01,18.0,0.0,0.0,21.0,30.0,8.0,0.0,Entra después de 2021
+MOTORNATION | JMC GRAND AVENUE,MOTORNATION,MOTORNATION,JMC GRAND AVENUE,MOTORNATION | JMC GRAND AVENUE,Camiones ligeros,Pick Ups,1316,0,2024-03-01,2025-12-01,22.0,0.0,0.0,0.0,923.0,393.0,0.0,Entra después de 2021
+MOTORNATION | JMC VIGUS,MOTORNATION,MOTORNATION,JMC VIGUS,MOTORNATION | JMC VIGUS,Camiones ligeros,Pick Ups,2911,0,2021-01-01,2025-12-01,60.0,262.0,583.0,983.0,706.0,377.0,0.0,Completa (vende ene-21 y dic-25)
+MOTORNATION | SERES 5 EV,MOTORNATION,MOTORNATION,SERES 5 EV,MOTORNATION | SERES 5 EV,Camiones ligeros,SUV's,3,0,2025-03-01,2025-09-01,3.0,0.0,0.0,0.0,0.0,3.0,0.0,Entra después de 2021
+MOTORNATION | SERES 5 MAX,MOTORNATION,MOTORNATION,SERES 5 MAX,MOTORNATION | SERES 5 MAX,Camiones ligeros,Pick Ups,36,0,2024-06-01,2025-12-01,17.0,0.0,0.0,0.0,14.0,22.0,0.0,Entra después de 2021
+MOTORNATION | STAR TRUCK,MOTORNATION,MOTORNATION,STAR TRUCK,MOTORNATION | STAR TRUCK,Camiones ligeros,Pick Ups,431,0,2024-08-01,2024-10-01,3.0,0.0,0.0,0.0,431.0,0.0,0.0,Sale antes de 2025
+MOTORNATION | T77,MOTORNATION,MOTORNATION,T77,MOTORNATION | T77,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Mazda | BT-50,Mazda,Mazda,BT-50,Mazda | BT-50,Camiones ligeros,Pick Ups,1117,0,2025-01-01,2025-12-01,12.0,0.0,0.0,0.0,0.0,1117.0,0.0,Entra después de 2021
+Mazda | CX-3,Mazda,Mazda,CX-3,Mazda | CX-3,Camiones ligeros,SUV's,21980,13989,2021-01-01,2025-12-01,58.0,5027.0,2598.0,1990.0,4826.0,7539.0,0.6364,Completa (vende ene-21 y dic-25)
+Mazda | CX-30,Mazda,Mazda,CX-30,Mazda | CX-30,Camiones ligeros,SUV's,78385,78385,2021-01-01,2025-12-01,60.0,8490.0,5093.0,10362.0,24542.0,29898.0,1.0,Completa (vende ene-21 y dic-25)
+Mazda | CX-5,Mazda,Mazda,CX-5,Mazda | CX-5,Camiones ligeros,SUV's,67281,0,2021-01-01,2025-12-01,60.0,9162.0,14605.0,12193.0,16835.0,14486.0,0.0,Completa (vende ene-21 y dic-25)
+Mazda | CX-50,Mazda,Mazda,CX-50,Mazda | CX-50,Camiones ligeros,SUV's,7876,0,2023-02-01,2025-12-01,35.0,0.0,0.0,1901.0,3242.0,2733.0,0.0,Entra después de 2021
+Mazda | CX-70,Mazda,Mazda,CX-70,Mazda | CX-70,Camiones ligeros,SUV's,1053,0,2024-05-01,2025-12-01,18.0,0.0,0.0,0.0,562.0,491.0,0.0,Entra después de 2021
+Mazda | CX-9,Mazda,Mazda,CX-9,Mazda | CX-9,Camiones ligeros,SUV's,2644,0,2021-01-01,2023-11-01,34.0,1267.0,674.0,703.0,0.0,0.0,0.0,Sale antes de 2025
+Mazda | CX-90,Mazda,Mazda,CX-90,Mazda | CX-90,Camiones ligeros,SUV's,6022,0,2023-05-01,2025-12-01,32.0,0.0,0.0,971.0,2152.0,2899.0,0.0,Entra después de 2021
+Mazda | Cx-7,Mazda,Mazda,Cx-7,Mazda | Cx-7,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Mazda | Mazda 2,Mazda,Mazda,Mazda 2,Mazda | Mazda 2,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Mazda | Mazda 2 Hatchback,Mazda,Mazda,Mazda 2 Hatchback,Mazda | Mazda 2 Hatchback,Automóviles,Subcompactos,23125,23125,2021-01-01,2025-12-01,60.0,1452.0,3958.0,7235.0,5378.0,5102.0,1.0,Completa (vende ene-21 y dic-25)
+Mazda | Mazda 2 Sedán,Mazda,Mazda,Mazda 2 Sedán,Mazda | Mazda 2 Sedán,Automóviles,Subcompactos,61301,61301,2021-01-01,2025-12-01,60.0,3603.0,7007.0,12869.0,16453.0,21369.0,1.0,Completa (vende ene-21 y dic-25)
+Mazda | Mazda 3 Hatchback,Mazda,Mazda,Mazda 3 Hatchback,Mazda | Mazda 3 Hatchback,Automóviles,Compactos,29304,1868,2021-01-01,2025-12-01,59.0,6540.0,4780.0,6580.0,6266.0,5138.0,0.0637,Completa (vende ene-21 y dic-25)
+Mazda | Mazda 3 Sedán,Mazda,Mazda,Mazda 3 Sedán,Mazda | Mazda 3 Sedán,Automóviles,Compactos,71691,71685,2021-01-01,2025-12-01,60.0,10020.0,8262.0,20009.0,18366.0,15034.0,0.9999,Completa (vende ene-21 y dic-25)
+Mazda | Mazda 5,Mazda,Mazda,Mazda 5,Mazda | Mazda 5,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Mazda | Mazda 6,Mazda,Mazda,Mazda 6,Mazda | Mazda 6,Automóviles,De Lujo,475,0,2021-01-01,2021-08-01,8.0,475.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Mazda | Mx-5,Mazda,Mazda,Mx-5,Mazda | Mx-5,Automóviles,Deportivos,5740,0,2021-01-01,2025-12-01,60.0,865.0,1298.0,1204.0,1175.0,1198.0,0.0,Completa (vende ene-21 y dic-25)
+Mercedes Benz | AMG GT,Mercedes Benz,Mercedes Benz,AMG GT,Mercedes Benz | AMG GT,Automóviles,De Lujo,200,0,2021-01-01,2025-12-01,47.0,15.0,84.0,39.0,27.0,35.0,0.0,Completa (vende ene-21 y dic-25)
+Mercedes Benz | CLA,Mercedes Benz,Mercedes Benz,CLA,Mercedes Benz | CLA,Automóviles,De Lujo,4097,0,2021-01-01,2025-12-01,60.0,1060.0,884.0,779.0,916.0,458.0,0.0,Completa (vende ene-21 y dic-25)
+Mercedes Benz | CLE,Mercedes Benz,Mercedes Benz,CLE,Mercedes Benz | CLE,Automóviles,De Lujo,358,0,2024-08-01,2025-12-01,17.0,0.0,0.0,0.0,128.0,230.0,0.0,Entra después de 2021
+Mercedes Benz | CLS,Mercedes Benz,Mercedes Benz,CLS,Mercedes Benz | CLS,Automóviles,De Lujo,86,0,2021-06-01,2024-04-01,17.0,9.0,74.0,2.0,1.0,0.0,0.0,Sale antes de 2025
+Mercedes Benz | Clase A Sedan,Mercedes Benz,Mercedes Benz,Clase A Sedan,Mercedes Benz | Clase A Sedan,Automóviles,De Lujo,1557,0,2021-01-01,2025-12-01,59.0,226.0,401.0,354.0,300.0,276.0,0.0,Completa (vende ene-21 y dic-25)
+Mercedes Benz | Clase A hatchback,Mercedes Benz,Mercedes Benz,Clase A hatchback,Mercedes Benz | Clase A hatchback,Automóviles,De Lujo,1299,0,2021-01-01,2025-12-01,60.0,211.0,283.0,249.0,322.0,234.0,0.0,Completa (vende ene-21 y dic-25)
+Mercedes Benz | Clase C Sedan,Mercedes Benz,Mercedes Benz,Clase C Sedan,Mercedes Benz | Clase C Sedan,Automóviles,De Lujo,3086,0,2021-01-01,2025-12-01,54.0,64.0,887.0,902.0,816.0,417.0,0.0,Completa (vende ene-21 y dic-25)
+Mercedes Benz | Clase C coupe,Mercedes Benz,Mercedes Benz,Clase C coupe,Mercedes Benz | Clase C coupe,Automóviles,De Lujo,5,0,2021-01-01,2021-04-01,3.0,5.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Mercedes Benz | Clase E coupe,Mercedes Benz,Mercedes Benz,Clase E coupe,Mercedes Benz | Clase E coupe,Automóviles,De Lujo,67,0,2021-01-01,2023-06-01,26.0,40.0,22.0,5.0,0.0,0.0,0.0,Sale antes de 2025
+Mercedes Benz | Clase E sedan,Mercedes Benz,Mercedes Benz,Clase E sedan,Mercedes Benz | Clase E sedan,Automóviles,De Lujo,1021,0,2021-01-01,2025-12-01,51.0,223.0,192.0,26.0,278.0,302.0,0.0,Completa (vende ene-21 y dic-25)
+Mercedes Benz | Clase G,Mercedes Benz,Mercedes Benz,Clase G,Mercedes Benz | Clase G,Camiones ligeros,SUV's,2472,0,2021-01-01,2025-12-01,60.0,523.0,660.0,451.0,458.0,380.0,0.0,Completa (vende ene-21 y dic-25)
+Mercedes Benz | Clase GLE,Mercedes Benz,Mercedes Benz,Clase GLE,Mercedes Benz | Clase GLE,Camiones ligeros,SUV's,14995,0,2021-01-01,2025-12-01,60.0,4074.0,3843.0,3230.0,2097.0,1751.0,0.0,Completa (vende ene-21 y dic-25)
+Mercedes Benz | Clase GLS,Mercedes Benz,Mercedes Benz,Clase GLS,Mercedes Benz | Clase GLS,Camiones ligeros,SUV's,2396,0,2021-01-01,2025-12-01,60.0,760.0,662.0,270.0,410.0,294.0,0.0,Completa (vende ene-21 y dic-25)
+Mercedes Benz | Clase S coupe,Mercedes Benz,Mercedes Benz,Clase S coupe,Mercedes Benz | Clase S coupe,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Mercedes Benz | Clase S sedan,Mercedes Benz,Mercedes Benz,Clase S sedan,Mercedes Benz | Clase S sedan,Automóviles,De Lujo,460,0,2021-05-01,2025-12-01,55.0,136.0,129.0,89.0,59.0,47.0,0.0,Presente 2021 y 2025 (meses parciales)
+Mercedes Benz | Clase SL,Mercedes Benz,Mercedes Benz,Clase SL,Mercedes Benz | Clase SL,Automóviles,De Lujo,120,0,2023-08-01,2025-12-01,29.0,0.0,0.0,27.0,40.0,53.0,0.0,Entra después de 2021
+Mercedes Benz | Clase V,Mercedes Benz,Mercedes Benz,Clase V,Mercedes Benz | Clase V,Camiones ligeros,SUV's,99,0,2021-01-01,2021-08-01,8.0,99.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Mercedes Benz | EQA,Mercedes Benz,Mercedes Benz,EQA,Mercedes Benz | EQA,Camiones ligeros,SUV's,385,0,2021-11-01,2025-12-01,48.0,12.0,143.0,120.0,71.0,39.0,0.0,Presente 2021 y 2025 (meses parciales)
+Mercedes Benz | EQB,Mercedes Benz,Mercedes Benz,EQB,Mercedes Benz | EQB,Camiones ligeros,SUV's,299,0,2022-11-01,2025-12-01,34.0,0.0,38.0,121.0,85.0,55.0,0.0,Entra después de 2021
+Mercedes Benz | EQC,Mercedes Benz,Mercedes Benz,EQC,Mercedes Benz | EQC,Camiones ligeros,SUV's,178,0,2021-02-01,2025-11-01,42.0,29.0,52.0,58.0,30.0,9.0,0.0,Presente 2021 y 2025 (meses parciales)
+Mercedes Benz | EQE,Mercedes Benz,Mercedes Benz,EQE,Mercedes Benz | EQE,Automóviles,De Lujo,123,0,2023-04-01,2025-12-01,30.0,0.0,0.0,71.0,27.0,25.0,0.0,Entra después de 2021
+Mercedes Benz | EQE SUV,Mercedes Benz,Mercedes Benz,EQE SUV,Mercedes Benz | EQE SUV,Camiones ligeros,SUV's,282,0,2023-08-01,2025-12-01,29.0,0.0,0.0,56.0,88.0,138.0,0.0,Entra después de 2021
+Mercedes Benz | EQS,Mercedes Benz,Mercedes Benz,EQS,Mercedes Benz | EQS,Automóviles,De Lujo,96,0,2022-05-01,2025-11-01,31.0,0.0,30.0,22.0,21.0,23.0,0.0,Entra después de 2021
+Mercedes Benz | EQS SUV,Mercedes Benz,Mercedes Benz,EQS SUV,Mercedes Benz | EQS SUV,Camiones ligeros,SUV's,140,0,2023-09-01,2025-12-01,27.0,0.0,0.0,45.0,45.0,50.0,0.0,Entra después de 2021
+Mercedes Benz | GLA,Mercedes Benz,Mercedes Benz,GLA,Mercedes Benz | GLA,Camiones ligeros,SUV's,2783,0,2021-01-01,2025-12-01,59.0,374.0,748.0,561.0,633.0,467.0,0.0,Completa (vende ene-21 y dic-25)
+Mercedes Benz | GLB,Mercedes Benz,Mercedes Benz,GLB,Mercedes Benz | GLB,Camiones ligeros,SUV's,3154,3154,2021-01-01,2025-12-01,60.0,779.0,668.0,543.0,650.0,514.0,1.0,Completa (vende ene-21 y dic-25)
+Mercedes Benz | GLC,Mercedes Benz,Mercedes Benz,GLC,Mercedes Benz | GLC,Camiones ligeros,SUV's,11164,0,2021-01-01,2025-12-01,60.0,2467.0,1927.0,2391.0,2267.0,2112.0,0.0,Completa (vende ene-21 y dic-25)
+Mercedes Benz | SLC,Mercedes Benz,Mercedes Benz,SLC,Mercedes Benz | SLC,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Mercedes Benz | Sprinter,Mercedes Benz,Mercedes Benz,Sprinter,Mercedes Benz | Sprinter,Camiones ligeros,SUV's,16175,0,2021-01-01,2025-12-01,60.0,2645.0,3788.0,3975.0,3136.0,2631.0,0.0,Completa (vende ene-21 y dic-25)
+Mercedes Benz | Vito,Mercedes Benz,Mercedes Benz,Vito,Mercedes Benz | Vito,Camiones ligeros,SUV's,123,0,2025-01-01,2025-12-01,11.0,0.0,0.0,0.0,0.0,123.0,0.0,Entra después de 2021
+Mini | MINI 3 PTAS,Mini,Mini,MINI 3 PTAS,Mini | MINI 3 PTAS,Automóviles,De Lujo,8212,0,2021-01-01,2025-12-01,60.0,1978.0,1810.0,1657.0,1215.0,1552.0,0.0,Completa (vende ene-21 y dic-25)
+Mini | MINI 5 PTAS,Mini,Mini,MINI 5 PTAS,Mini | MINI 5 PTAS,Automóviles,De Lujo,2756,0,2021-01-01,2025-12-01,58.0,757.0,563.0,550.0,371.0,515.0,0.0,Completa (vende ene-21 y dic-25)
+Mini | MINI Aceman,Mini,Mini,MINI Aceman,Mini | MINI Aceman,Automóviles,De Lujo,384,0,2024-10-01,2025-12-01,15.0,0.0,0.0,0.0,76.0,308.0,0.0,Entra después de 2021
+Mini | MINI CLUBMAN,Mini,Mini,MINI CLUBMAN,Mini | MINI CLUBMAN,Automóviles,De Lujo,357,0,2021-01-01,2025-08-01,51.0,120.0,88.0,76.0,69.0,4.0,0.0,Presente 2021 y 2025 (meses parciales)
+Mini | MINI CONVERTIBLE,Mini,Mini,MINI CONVERTIBLE,Mini | MINI CONVERTIBLE,Automóviles,De Lujo,812,0,2021-01-01,2025-12-01,56.0,189.0,114.0,207.0,107.0,195.0,0.0,Completa (vende ene-21 y dic-25)
+Mini | MINI COUNTRYMAN,Mini,Mini,MINI COUNTRYMAN,Mini | MINI COUNTRYMAN,Camiones ligeros,SUV's,4827,0,2021-01-01,2025-12-01,60.0,920.0,899.0,995.0,1148.0,865.0,0.0,Completa (vende ene-21 y dic-25)
+Mini | MINI COUPE,Mini,Mini,MINI COUPE,Mini | MINI COUPE,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Mini | MINI Countryman E,Mini,Mini,MINI Countryman E,Mini | MINI Countryman E,Automóviles,De Lujo,225,0,2024-10-01,2025-12-01,15.0,0.0,0.0,0.0,62.0,163.0,0.0,Entra después de 2021
+Mini | MINI E,Mini,Mini,MINI E,Mini | MINI E,Automóviles,De Lujo,1176,0,2021-10-01,2025-12-01,50.0,53.0,381.0,222.0,215.0,305.0,0.0,Presente 2021 y 2025 (meses parciales)
+Mini | MINI PACEMAN,Mini,Mini,MINI PACEMAN,Mini | MINI PACEMAN,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Mini | MINI ROADSTER,Mini,Mini,MINI ROADSTER,Mini | MINI ROADSTER,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Mitsubishi | Eclipse Cross,Mitsubishi,Mitsubishi,Eclipse Cross,Mitsubishi | Eclipse Cross,Camiones ligeros,SUV's,28,0,2021-01-01,2021-08-01,6.0,28.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Mitsubishi | L200,Mitsubishi,Mitsubishi,L200,Mitsubishi | L200,Camiones ligeros,Pick Ups,53148,0,2021-01-01,2025-12-01,60.0,8812.0,9508.0,10323.0,11886.0,12619.0,0.0,Completa (vende ene-21 y dic-25)
+Mitsubishi | Mirage,Mitsubishi,Mitsubishi,Mirage,Mitsubishi | Mirage,Automóviles,Subcompactos,254,0,2021-01-01,2023-11-01,3.0,5.0,0.0,249.0,0.0,0.0,0.0,Sale antes de 2025
+Mitsubishi | Mirage G4,Mitsubishi,Mitsubishi,Mirage G4,Mitsubishi | Mirage G4,Automóviles,Subcompactos,20139,0,2021-01-01,2025-12-01,59.0,6116.0,3891.0,3967.0,4030.0,2135.0,0.0,Completa (vende ene-21 y dic-25)
+Mitsubishi | Montero Limited,Mitsubishi,Mitsubishi,Montero Limited,Mitsubishi | Montero Limited,Camiones ligeros,SUV's,25,0,2024-04-01,2024-05-01,2.0,0.0,0.0,0.0,25.0,0.0,0.0,Sale antes de 2025
+Mitsubishi | Montero Sport,Mitsubishi,Mitsubishi,Montero Sport,Mitsubishi | Montero Sport,Camiones ligeros,SUV's,1325,0,2021-01-01,2025-12-01,55.0,288.0,440.0,276.0,150.0,171.0,0.0,Completa (vende ene-21 y dic-25)
+Mitsubishi | Outlander,Mitsubishi,Mitsubishi,Outlander,Mitsubishi | Outlander,Camiones ligeros,SUV's,298,0,2021-01-01,2024-06-01,12.0,291.0,1.0,0.0,6.0,0.0,0.0,Sale antes de 2025
+Mitsubishi | Outlander PHEV,Mitsubishi,Mitsubishi,Outlander PHEV,Mitsubishi | Outlander PHEV,Camiones ligeros,SUV's,2401,0,2021-01-01,2025-12-01,53.0,181.0,198.0,531.0,678.0,813.0,0.0,Completa (vende ene-21 y dic-25)
+Mitsubishi | Outlander Sport,Mitsubishi,Mitsubishi,Outlander Sport,Mitsubishi | Outlander Sport,Camiones ligeros,SUV's,9652,0,2024-07-01,2025-12-01,18.0,0.0,0.0,0.0,2408.0,7244.0,0.0,Entra después de 2021
+Mitsubishi | Xpander,Mitsubishi,Mitsubishi,Xpander,Mitsubishi | Xpander,Camiones ligeros,SUV's,22107,0,2021-07-01,2025-12-01,54.0,2151.0,5584.0,3837.0,5523.0,5012.0,0.0,Presente 2021 y 2025 (meses parciales)
+Nissan | 370 Z,Nissan,Nissan,370 Z,Nissan | 370 Z,Automóviles,Deportivos,80,0,2021-01-01,2022-12-01,16.0,35.0,45.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Nissan | Altima,Nissan,Nissan,Altima,Nissan | Altima,Automóviles,De Lujo,2047,0,2021-01-01,2025-08-01,55.0,463.0,419.0,901.0,241.0,23.0,0.0,Presente 2021 y 2025 (meses parciales)
+Nissan | Armada,Nissan,Nissan,Armada,Nissan | Armada,Camiones ligeros,SUV's,7,0,2021-01-01,2021-04-01,4.0,7.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Nissan | Cabstar Mediano,Nissan,Nissan,Cabstar Mediano,Nissan | Cabstar Mediano,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Nissan | Frontier V6,Nissan,Nissan,Frontier V6,Nissan | Frontier V6,Camiones ligeros,Pick Ups,5996,0,2021-03-01,2025-12-01,54.0,717.0,1397.0,1178.0,1387.0,1317.0,0.0,Presente 2021 y 2025 (meses parciales)
+Nissan | GT-R,Nissan,Nissan,GT-R,Nissan | GT-R,Automóviles,Deportivos,6,0,2021-01-01,2025-02-01,4.0,2.0,0.0,3.0,0.0,1.0,0.0,Presente 2021 y 2025 (meses parciales)
+Nissan | Juke,Nissan,Nissan,Juke,Nissan | Juke,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Nissan | Kicks,Nissan,Nissan,Kicks,Nissan | Kicks,Camiones ligeros,SUV's,99530,99530,2021-01-01,2025-12-01,60.0,13988.0,16265.0,19322.0,23679.0,26276.0,1.0,Completa (vende ene-21 y dic-25)
+Nissan | Leaf,Nissan,Nissan,Leaf,Nissan | Leaf,Automóviles,Compactos,39,0,2021-01-01,2023-02-01,16.0,11.0,26.0,2.0,0.0,0.0,0.0,Sale antes de 2025
+Nissan | Magnite,Nissan,Nissan,Magnite,Nissan | Magnite,Camiones ligeros,SUV's,19212,0,2025-03-01,2025-12-01,10.0,0.0,0.0,0.0,0.0,19212.0,0.0,Entra después de 2021
+Nissan | March,Nissan,Nissan,March,Nissan | March,Automóviles,Subcompactos,153882,153882,2021-01-01,2025-12-01,60.0,34974.0,28986.0,30595.0,27926.0,31401.0,1.0,Completa (vende ene-21 y dic-25)
+Nissan | Maxima,Nissan,Nissan,Maxima,Nissan | Maxima,Automóviles,De Lujo,1,0,2021-04-01,2021-04-01,1.0,1.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Nissan | Murano,Nissan,Nissan,Murano,Nissan | Murano,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Nissan | NP300,Nissan,Nissan,NP300,Nissan | NP300,Camiones ligeros,Pick Ups,267642,267642,2021-01-01,2025-12-01,60.0,47884.0,40427.0,61878.0,59031.0,58422.0,1.0,Completa (vende ene-21 y dic-25)
+Nissan | NV 200 Cargo,Nissan,Nissan,NV 200 Cargo,Nissan | NV 200 Cargo,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Nissan | NV 200 NY TAXI,Nissan,Nissan,NV 200 NY TAXI,Nissan | NV 200 NY TAXI,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Nissan | NV2500 V6 Toldo Alto,Nissan,Nissan,NV2500 V6 Toldo Alto,Nissan | NV2500 V6 Toldo Alto,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Nissan | Note,Nissan,Nissan,Note,Nissan | Note,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Nissan | Pathfinder,Nissan,Nissan,Pathfinder,Nissan | Pathfinder,Camiones ligeros,SUV's,2688,0,2021-01-01,2025-12-01,48.0,117.0,126.0,966.0,801.0,678.0,0.0,Completa (vende ene-21 y dic-25)
+Nissan | Sentra,Nissan,Nissan,Sentra,Nissan | Sentra,Automóviles,Compactos,116106,116106,2021-01-01,2025-12-01,60.0,22469.0,21032.0,26982.0,23694.0,21929.0,1.0,Completa (vende ene-21 y dic-25)
+Nissan | Tiida Sedan,Nissan,Nissan,Tiida Sedan,Nissan | Tiida Sedan,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Nissan | Titan,Nissan,Nissan,Titan,Nissan | Titan,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Nissan | Urvan Panel,Nissan,Nissan,Urvan Panel,Nissan | Urvan Panel,Camiones ligeros,SUV's,19930,0,2021-01-01,2025-12-01,60.0,3389.0,2659.0,3990.0,4496.0,5396.0,0.0,Completa (vende ene-21 y dic-25)
+Nissan | Urvan Pasajeros,Nissan,Nissan,Urvan Pasajeros,Nissan | Urvan Pasajeros,Camiones ligeros,SUV's,20172,0,2021-01-01,2025-12-01,60.0,2621.0,3866.0,5275.0,5006.0,3404.0,0.0,Completa (vende ene-21 y dic-25)
+Nissan | Versa,Nissan,Nissan,Versa,Nissan | Versa,Automóviles,Compactos,378257,378257,2021-01-01,2025-12-01,60.0,69775.0,48055.0,76926.0,93278.0,90223.0,1.0,Completa (vende ene-21 y dic-25)
+Nissan | Xtrail,Nissan,Nissan,Xtrail,Nissan | Xtrail,Camiones ligeros,SUV's,57666,0,2021-01-01,2025-12-01,60.0,7465.0,5637.0,12931.0,15491.0,16142.0,0.0,Completa (vende ene-21 y dic-25)
+Nissan | Z,Nissan,Nissan,Z,Nissan | Z,Automóviles,Deportivos,230,0,2023-01-01,2025-12-01,35.0,0.0,0.0,107.0,86.0,37.0,0.0,Entra después de 2021
+Omoda | C5,Omoda,Chery,C5,Omoda | C5,Camiones ligeros,SUV's,14844,0,2022-10-01,2025-03-01,30.0,0.0,1001.0,9655.0,3347.0,841.0,0.0,Entra después de 2021
+Omoda | Jaecoo 7,Omoda,Chery,Jaecoo 7,Omoda | Jaecoo 7,Camiones ligeros,SUV's,1194,0,2024-02-01,2025-03-01,14.0,0.0,0.0,0.0,1016.0,178.0,0.0,Entra después de 2021
+Omoda | O5,Omoda,Chery,O5,Omoda | O5,Automóviles,Subcompactos,4610,0,2023-06-01,2025-03-01,22.0,0.0,0.0,1674.0,2038.0,898.0,0.0,Entra después de 2021
+Peugeot | 2008,Peugeot,Stellantis,2008,Peugeot | 2008,Camiones ligeros,SUV's,15090,0,2021-01-01,2025-12-01,59.0,2216.0,2142.0,3220.0,3960.0,3552.0,0.0,Completa (vende ene-21 y dic-25)
+Peugeot | 207 CC,Peugeot,Stellantis,207 CC,Peugeot | 207 CC,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Peugeot | 208,Peugeot,Stellantis,208,Peugeot | 208,Automóviles,Subcompactos,1099,0,2021-01-01,2023-08-01,32.0,422.0,430.0,247.0,0.0,0.0,0.0,Sale antes de 2025
+Peugeot | 3008,Peugeot,Stellantis,3008,Peugeot | 3008,Camiones ligeros,SUV's,7133,0,2021-01-01,2025-12-01,60.0,1153.0,998.0,2045.0,1656.0,1281.0,0.0,Completa (vende ene-21 y dic-25)
+Peugeot | 301,Peugeot,Stellantis,301,Peugeot | 301,Automóviles,Subcompactos,1618,0,2021-01-01,2025-08-01,43.0,819.0,632.0,134.0,31.0,2.0,0.0,Presente 2021 y 2025 (meses parciales)
+Peugeot | 308,Peugeot,Stellantis,308,Peugeot | 308,Automóviles,Compactos,5,0,2021-01-01,2022-08-01,3.0,4.0,1.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Peugeot | 308 Cc,Peugeot,Stellantis,308 Cc,Peugeot | 308 Cc,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Peugeot | 5008,Peugeot,Stellantis,5008,Peugeot | 5008,Camiones ligeros,SUV's,916,0,2021-01-01,2025-12-01,36.0,282.0,276.0,176.0,0.0,182.0,0.0,Completa (vende ene-21 y dic-25)
+Peugeot | 508,Peugeot,Stellantis,508,Peugeot | 508,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Peugeot | E-Partner,Peugeot,Stellantis,E-Partner,Peugeot | E-Partner,Camiones ligeros,Minivans,486,0,2023-04-01,2025-12-01,26.0,0.0,0.0,55.0,32.0,399.0,0.0,Entra después de 2021
+Peugeot | Expert Cargo Van,Peugeot,Stellantis,Expert Cargo Van,Peugeot | Expert Cargo Van,Camiones ligeros,Pick Ups,2468,0,2021-01-01,2025-12-01,59.0,421.0,303.0,513.0,533.0,698.0,0.0,Completa (vende ene-21 y dic-25)
+Peugeot | LANDTREK,Peugeot,Stellantis,LANDTREK,Peugeot | LANDTREK,Camiones ligeros,Pick Ups,2814,0,2021-01-01,2025-11-01,44.0,862.0,462.0,102.0,1205.0,183.0,0.0,Presente 2021 y 2025 (meses parciales)
+Peugeot | Manager Hdi,Peugeot,Stellantis,Manager Hdi,Peugeot | Manager Hdi,Camiones ligeros,Pick Ups,4344,0,2021-01-01,2025-12-01,58.0,533.0,386.0,629.0,1551.0,1245.0,0.0,Completa (vende ene-21 y dic-25)
+Peugeot | Nuevo 207,Peugeot,Stellantis,Nuevo 207,Peugeot | Nuevo 207,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Peugeot | Partner,Peugeot,Stellantis,Partner,Peugeot | Partner,Camiones ligeros,Pick Ups,17938,0,2021-01-01,2025-12-01,60.0,3325.0,1673.0,4186.0,4649.0,4105.0,0.0,Completa (vende ene-21 y dic-25)
+Peugeot | Partner Rapid,Peugeot,Stellantis,Partner Rapid,Peugeot | Partner Rapid,Camiones ligeros,Minivans,5524,0,2024-04-01,2025-12-01,21.0,0.0,0.0,0.0,2235.0,3289.0,0.0,Entra después de 2021
+Peugeot | Partner Tepee Outdoor,Peugeot,Stellantis,Partner Tepee Outdoor,Peugeot | Partner Tepee Outdoor,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Peugeot | RIFTER,Peugeot,Stellantis,RIFTER,Peugeot | RIFTER,Camiones ligeros,Pick Ups,10935,0,2021-01-01,2025-12-01,60.0,1316.0,907.0,1926.0,3003.0,3783.0,0.0,Completa (vende ene-21 y dic-25)
+Peugeot | Rcz,Peugeot,Stellantis,Rcz,Peugeot | Rcz,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Porsche | 718 Boxster,Porsche,Porsche,718 Boxster,Porsche | 718 Boxster,Automóviles,Deportivos,303,0,2021-01-01,2025-12-01,48.0,57.0,23.0,34.0,38.0,151.0,0.0,Completa (vende ene-21 y dic-25)
+Porsche | 911 Carrera / Turbo / GT,Porsche,Porsche,911 Carrera / Turbo / GT,Porsche | 911 Carrera / Turbo / GT,Automóviles,Deportivos,2150,0,2021-01-01,2025-12-01,60.0,256.0,215.0,311.0,599.0,769.0,0.0,Completa (vende ene-21 y dic-25)
+Porsche | Cayenne,Porsche,Porsche,Cayenne,Porsche | Cayenne,Camiones ligeros,SUV's,3314,0,2021-01-01,2025-12-01,60.0,348.0,624.0,488.0,935.0,919.0,0.0,Completa (vende ene-21 y dic-25)
+Porsche | Cayman,Porsche,Porsche,Cayman,Porsche | Cayman,Automóviles,De Lujo,704,0,2021-01-01,2025-12-01,51.0,55.0,25.0,44.0,182.0,398.0,0.0,Completa (vende ene-21 y dic-25)
+Porsche | Macan,Porsche,Porsche,Macan,Porsche | Macan,Camiones ligeros,SUV's,2871,0,2021-01-01,2025-12-01,60.0,420.0,374.0,666.0,689.0,722.0,0.0,Completa (vende ene-21 y dic-25)
+Porsche | Panamera,Porsche,Porsche,Panamera,Porsche | Panamera,Automóviles,De Lujo,228,0,2021-03-01,2025-12-01,51.0,35.0,42.0,43.0,51.0,57.0,0.0,Presente 2021 y 2025 (meses parciales)
+Porsche | Taycan,Porsche,Porsche,Taycan,Porsche | Taycan,Automóviles,Deportivos,420,0,2021-02-01,2025-12-01,58.0,131.0,97.0,87.0,51.0,54.0,0.0,Presente 2021 y 2025 (meses parciales)
+Renault | Arkana,Renault,Renault,Arkana,Renault | Arkana,Camiones ligeros,SUV's,3181,0,2024-09-01,2025-12-01,16.0,0.0,0.0,0.0,876.0,2305.0,0.0,Entra después de 2021
+Renault | Captur,Renault,Renault,Captur,Renault | Captur,Camiones ligeros,SUV's,1854,0,2021-01-01,2023-08-01,25.0,1242.0,604.0,8.0,0.0,0.0,0.0,Sale antes de 2025
+Renault | Duster,Renault,Renault,Duster,Renault | Duster,Camiones ligeros,SUV's,21413,0,2021-01-01,2025-12-01,60.0,6257.0,6039.0,5521.0,1646.0,1950.0,0.0,Completa (vende ene-21 y dic-25)
+Renault | Kangoo,Renault,Renault,Kangoo,Renault | Kangoo,Camiones ligeros,Pick Ups,13958,0,2021-01-01,2025-12-01,56.0,1704.0,4236.0,3509.0,2613.0,1896.0,0.0,Completa (vende ene-21 y dic-25)
+Renault | Kangoo ZE,Renault,Renault,Kangoo ZE,Renault | Kangoo ZE,Camiones ligeros,Pick Ups,409,0,2021-01-01,2025-12-01,25.0,232.0,150.0,0.0,7.0,20.0,0.0,Completa (vende ene-21 y dic-25)
+Renault | Kardian,Renault,Renault,Kardian,Renault | Kardian,Automóviles,Compactos,3437,0,2024-06-01,2025-12-01,19.0,0.0,0.0,0.0,1312.0,2125.0,0.0,Entra después de 2021
+Renault | Koleos,Renault,Renault,Koleos,Renault | Koleos,Camiones ligeros,SUV's,8079,0,2021-01-01,2025-12-01,60.0,1611.0,2586.0,2528.0,881.0,473.0,0.0,Completa (vende ene-21 y dic-25)
+Renault | Kwid,Renault,Renault,Kwid,Renault | Kwid,Automóviles,Subcompactos,80436,0,2021-01-01,2025-12-01,60.0,11368.0,13809.0,19906.0,17195.0,18158.0,0.0,Completa (vende ene-21 y dic-25)
+Renault | Kwid e-Tech,Renault,Renault,Kwid e-Tech,Renault | Kwid e-Tech,Automóviles,Subcompactos,783,0,2023-12-01,2025-12-01,25.0,0.0,0.0,8.0,350.0,425.0,0.0,Entra después de 2021
+Renault | Logan,Renault,Renault,Logan,Renault | Logan,Automóviles,Subcompactos,10851,0,2022-08-01,2025-10-01,34.0,0.0,2425.0,6950.0,681.0,795.0,0.0,Entra después de 2021
+Renault | MEGANE E-TECH,Renault,Renault,MEGANE E-TECH,Renault | MEGANE E-TECH,Automóviles,Subcompactos,38,0,2025-05-01,2025-12-01,8.0,0.0,0.0,0.0,0.0,38.0,0.0,Entra después de 2021
+Renault | Master,Renault,Renault,Master,Renault | Master,Camiones ligeros,Minivans,752,0,2024-03-01,2025-12-01,22.0,0.0,0.0,0.0,135.0,617.0,0.0,Entra después de 2021
+Renault | Master E- Tech eléctrico,Renault,Renault,Master E- Tech eléctrico,Renault | Master E- Tech eléctrico,Camiones ligeros,Minivans,82,0,2022-01-01,2025-12-01,7.0,0.0,50.0,0.0,0.0,32.0,0.0,Entra después de 2021
+Renault | Nueva Koleos,Renault,Renault,Nueva Koleos,Renault | Nueva Koleos,Camiones ligeros,SUV's,1266,0,2025-06-01,2025-12-01,7.0,0.0,0.0,0.0,0.0,1266.0,0.0,Entra después de 2021
+Renault | Oroch,Renault,Renault,Oroch,Renault | Oroch,Camiones ligeros,Pick Ups,17457,0,2021-01-01,2025-12-01,60.0,3955.0,4059.0,3478.0,3282.0,2683.0,0.0,Completa (vende ene-21 y dic-25)
+Renault | Sandero,Renault,Renault,Sandero,Renault | Sandero,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Renault | Sandero R.S. 2.0,Renault,Renault,Sandero R.S. 2.0,Renault | Sandero R.S. 2.0,Automóviles,Deportivos,77,0,2021-01-01,2021-10-01,8.0,77.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Renault | Stepway,Renault,Renault,Stepway,Renault | Stepway,Automóviles,Compactos,7640,0,2021-01-01,2025-12-01,59.0,1733.0,2640.0,1871.0,914.0,482.0,0.0,Completa (vende ene-21 y dic-25)
+Renault | Twizy,Renault,Renault,Twizy,Renault | Twizy,Automóviles,Subcompactos,37,0,2021-01-01,2021-09-01,6.0,37.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Renault | ZOE,Renault,Renault,ZOE,Renault | ZOE,Automóviles,Subcompactos,2,0,2021-06-01,2021-06-01,1.0,2.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+SEAT | Arona,SEAT,SEAT,Arona,SEAT | Arona,Camiones ligeros,SUV's,18545,0,2021-01-01,2025-12-01,60.0,5264.0,2738.0,4296.0,3771.0,2476.0,0.0,Completa (vende ene-21 y dic-25)
+SEAT | Ateca,SEAT,SEAT,Ateca,SEAT | Ateca,Camiones ligeros,SUV's,8364,0,2021-01-01,2025-12-01,60.0,1555.0,1333.0,2204.0,2203.0,1069.0,0.0,Completa (vende ene-21 y dic-25)
+SEAT | CUPRA Formentor,SEAT,SEAT,CUPRA Formentor,SEAT | CUPRA Formentor,Camiones ligeros,SUV's,15000,0,2021-04-01,2025-12-01,57.0,883.0,2910.0,3799.0,4165.0,3243.0,0.0,Presente 2021 y 2025 (meses parciales)
+SEAT | CUPRA Terramar,SEAT,SEAT,CUPRA Terramar,SEAT | CUPRA Terramar,Camiones ligeros,SUV's,1804,0,2025-05-01,2025-12-01,8.0,0.0,0.0,0.0,0.0,1804.0,0.0,Entra después de 2021
+SEAT | Ibiza 2 Ptas,SEAT,SEAT,Ibiza 2 Ptas,SEAT | Ibiza 2 Ptas,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+SEAT | Ibiza 4 Ptas,SEAT,SEAT,Ibiza 4 Ptas,SEAT | Ibiza 4 Ptas,Automóviles,Subcompactos,43511,0,2021-01-01,2025-12-01,60.0,10660.0,3072.0,8010.0,12016.0,9753.0,0.0,Completa (vende ene-21 y dic-25)
+SEAT | Leon,SEAT,SEAT,Leon,SEAT | Leon,Automóviles,Deportivos,11924,0,2021-01-01,2025-12-01,59.0,1784.0,1217.0,2037.0,3511.0,3375.0,0.0,Completa (vende ene-21 y dic-25)
+SEAT | Leon ST,SEAT,SEAT,Leon ST,SEAT | Leon ST,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+SEAT | Leon Sc 2p,SEAT,SEAT,Leon Sc 2p,SEAT | Leon Sc 2p,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+SEAT | Nuevo Toledo,SEAT,SEAT,Nuevo Toledo,SEAT | Nuevo Toledo,Automóviles,Compactos,13,0,2021-01-01,2022-04-01,8.0,10.0,3.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+SEAT | Tarraco,SEAT,SEAT,Tarraco,SEAT | Tarraco,Camiones ligeros,SUV's,2580,0,2021-01-01,2025-04-01,47.0,786.0,622.0,813.0,357.0,2.0,0.0,Presente 2021 y 2025 (meses parciales)
+Smart | FORTWO,Smart,Smart,FORTWO,Smart | FORTWO,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Smart | Forfour,Smart,Smart,Forfour,Smart | Forfour,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Smart | Roadster,Smart,Smart,Roadster,Smart | Roadster,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Subaru | Crosstrek,Subaru,Subaru,Crosstrek,Subaru | Crosstrek,Camiones ligeros,SUV's,3558,0,2023-06-01,2025-12-01,31.0,0.0,0.0,865.0,1003.0,1690.0,0.0,Entra después de 2021
+Subaru | Crosstrek MHEV,Subaru,Subaru,Crosstrek MHEV,Subaru | Crosstrek MHEV,Camiones ligeros,SUV's,750,0,2023-06-01,2025-12-01,31.0,0.0,0.0,277.0,228.0,245.0,0.0,Entra después de 2021
+Subaru | Forester,Subaru,Subaru,Forester,Subaru | Forester,Camiones ligeros,SUV's,7907,0,2021-01-01,2025-12-01,60.0,1247.0,1282.0,2046.0,1399.0,1933.0,0.0,Completa (vende ene-21 y dic-25)
+Subaru | Outback,Subaru,Subaru,Outback,Subaru | Outback,Camiones ligeros,SUV's,793,0,2023-01-01,2025-12-01,35.0,0.0,0.0,409.0,270.0,114.0,0.0,Entra después de 2021
+Subaru | Subaru BRZ,Subaru,Subaru,Subaru BRZ,Subaru | Subaru BRZ,Automóviles,Deportivos,822,0,2021-01-01,2025-12-01,51.0,47.0,161.0,196.0,212.0,206.0,0.0,Completa (vende ene-21 y dic-25)
+Subaru | WRX,Subaru,Subaru,WRX,Subaru | WRX,Automóviles,Deportivos,849,0,2021-01-01,2025-12-01,56.0,17.0,170.0,205.0,209.0,248.0,0.0,Completa (vende ene-21 y dic-25)
+Subaru | WRX STI,Subaru,Subaru,WRX STI,Subaru | WRX STI,Automóviles,Deportivos,34,0,2021-01-01,2022-11-01,9.0,33.0,1.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Subaru | XV,Subaru,Subaru,XV,Subaru | XV,Camiones ligeros,SUV's,1422,0,2021-01-01,2023-02-01,26.0,775.0,644.0,3.0,0.0,0.0,0.0,Sale antes de 2025
+Suzuki | Baleno,Suzuki,Suzuki,Baleno,Suzuki | Baleno,Automóviles,Subcompactos,12315,0,2021-05-01,2025-12-01,56.0,1435.0,2200.0,3317.0,3339.0,2024.0,0.0,Presente 2021 y 2025 (meses parciales)
+Suzuki | Ciaz,Suzuki,Suzuki,Ciaz,Suzuki | Ciaz,Automóviles,Compactos,2067,0,2021-01-01,2025-11-01,59.0,593.0,876.0,312.0,237.0,49.0,0.0,Presente 2021 y 2025 (meses parciales)
+Suzuki | DZIRE,Suzuki,Suzuki,DZIRE,Suzuki | DZIRE,Automóviles,Subcompactos,1347,0,2025-07-01,2025-12-01,6.0,0.0,0.0,0.0,0.0,1347.0,0.0,Entra después de 2021
+Suzuki | Ertiga,Suzuki,Suzuki,Ertiga,Suzuki | Ertiga,Automóviles,Compactos,34418,0,2021-01-01,2025-12-01,60.0,7487.0,7152.0,8162.0,6108.0,5509.0,0.0,Completa (vende ene-21 y dic-25)
+Suzuki | FRONX,Suzuki,Suzuki,FRONX,Suzuki | FRONX,Camiones ligeros,SUV's,6957,0,2023-08-01,2025-12-01,27.0,0.0,0.0,384.0,2483.0,4090.0,0.0,Entra después de 2021
+Suzuki | Grand Vitara,Suzuki,Suzuki,Grand Vitara,Suzuki | Grand Vitara,Camiones ligeros,SUV's,5761,0,2023-09-01,2025-12-01,28.0,0.0,0.0,876.0,3822.0,1063.0,0.0,Entra después de 2021
+Suzuki | Ignis,Suzuki,Suzuki,Ignis,Suzuki | Ignis,Automóviles,Subcompactos,32286,0,2021-01-01,2025-12-01,60.0,5748.0,6901.0,8038.0,8242.0,3357.0,0.0,Completa (vende ene-21 y dic-25)
+Suzuki | JIMNY,Suzuki,Suzuki,JIMNY,Suzuki | JIMNY,Camiones ligeros,SUV's,29368,0,2021-01-01,2025-12-01,60.0,5163.0,5504.0,3691.0,7016.0,7994.0,0.0,Completa (vende ene-21 y dic-25)
+Suzuki | S Cross,Suzuki,Suzuki,S Cross,Suzuki | S Cross,Camiones ligeros,SUV's,3318,0,2021-01-01,2025-10-01,55.0,893.0,992.0,520.0,474.0,439.0,0.0,Presente 2021 y 2025 (meses parciales)
+Suzuki | SWIFT BG,Suzuki,Suzuki,SWIFT BG,Suzuki | SWIFT BG,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Suzuki | Swift,Suzuki,Suzuki,Swift,Suzuki | Swift,Automóviles,Subcompactos,60547,0,2021-01-01,2025-12-01,60.0,8212.0,14774.0,12057.0,11940.0,13564.0,0.0,Completa (vende ene-21 y dic-25)
+Suzuki | Vitara,Suzuki,Suzuki,Vitara,Suzuki | Vitara,Camiones ligeros,SUV's,5495,0,2021-01-01,2023-06-01,28.0,3513.0,1967.0,15.0,0.0,0.0,0.0,Sale antes de 2025
+Toyota | 4Runner,Toyota,Toyota,4Runner,Toyota | 4Runner,Camiones ligeros,SUV's,1424,0,2025-05-01,2025-12-01,8.0,0.0,0.0,0.0,0.0,1424.0,0.0,Entra después de 2021
+Toyota | Avanza,Toyota,Toyota,Avanza,Toyota | Avanza,Automóviles,Compactos,52561,0,2021-01-01,2025-12-01,60.0,9302.0,8801.0,11784.0,10828.0,11846.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | C-HR,Toyota,Toyota,C-HR,Toyota | C-HR,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Toyota | Camry,Toyota,Toyota,Camry,Toyota | Camry,Automóviles,De Lujo,16705,0,2021-01-01,2025-12-01,60.0,3016.0,3143.0,2819.0,3923.0,3804.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | Corolla,Toyota,Toyota,Corolla,Toyota | Corolla,Automóviles,Compactos,51100,0,2021-01-01,2025-12-01,60.0,8770.0,8962.0,11526.0,11788.0,10054.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | Corolla Cross,Toyota,Toyota,Corolla Cross,Toyota | Corolla Cross,Camiones ligeros,SUV's,20560,0,2021-12-01,2025-12-01,49.0,316.0,2552.0,3236.0,7376.0,7080.0,0.0,Presente 2021 y 2025 (meses parciales)
+Toyota | GR Supra,Toyota,Toyota,GR Supra,Toyota | GR Supra,Automóviles,De Lujo,144,0,2021-01-01,2025-12-01,48.0,21.0,29.0,19.0,29.0,46.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | GR Yaris,Toyota,Toyota,GR Yaris,Toyota | GR Yaris,Automóviles,Deportivos,766,0,2021-07-01,2025-12-01,23.0,303.0,95.0,5.0,0.0,363.0,0.0,Presente 2021 y 2025 (meses parciales)
+Toyota | Hiace P,Toyota,Toyota,Hiace P,Toyota | Hiace P,Camiones ligeros,SUV's,7774,0,2021-01-01,2025-12-01,60.0,1691.0,1507.0,1556.0,1562.0,1458.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | Hiace V,Toyota,Toyota,Hiace V,Toyota | Hiace V,Camiones ligeros,SUV's,4207,0,2021-01-01,2025-12-01,58.0,501.0,928.0,788.0,944.0,1046.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | Highlander,Toyota,Toyota,Highlander,Toyota | Highlander,Camiones ligeros,SUV's,22371,0,2021-01-01,2025-12-01,60.0,3670.0,3611.0,3836.0,5195.0,6059.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | Hilux Dc,Toyota,Toyota,Hilux Dc,Toyota | Hilux Dc,Camiones ligeros,Pick Ups,96625,0,2021-01-01,2025-12-01,60.0,16635.0,20842.0,18117.0,21370.0,19661.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | Lcruiser,Toyota,Toyota,Lcruiser,Toyota | Lcruiser,Camiones ligeros,SUV's,51,0,2021-01-01,2021-09-01,7.0,51.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Toyota | Prius,Toyota,Toyota,Prius,Toyota | Prius,Automóviles,De Lujo,23684,0,2021-01-01,2025-12-01,56.0,4580.0,4692.0,3694.0,5253.0,5465.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | Prius-C,Toyota,Toyota,Prius-C,Toyota | Prius-C,Automóviles,Subcompactos,4868,0,2021-01-01,2021-10-01,10.0,4868.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Toyota | RAIZE,Toyota,Toyota,RAIZE,Toyota | RAIZE,Camiones ligeros,SUV's,34712,0,2021-12-01,2025-12-01,49.0,788.0,7189.0,9281.0,8890.0,8564.0,0.0,Presente 2021 y 2025 (meses parciales)
+Toyota | Rav4,Toyota,Toyota,Rav4,Toyota | Rav4,Camiones ligeros,SUV's,70795,0,2021-01-01,2025-12-01,60.0,11731.0,12074.0,15438.0,15768.0,15784.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | Sequoia,Toyota,Toyota,Sequoia,Toyota | Sequoia,Camiones ligeros,SUV's,1232,0,2021-01-01,2025-12-01,49.0,97.0,35.0,256.0,279.0,565.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | Sienna,Toyota,Toyota,Sienna,Toyota | Sienna,Camiones ligeros,Minivans,32513,0,2021-01-01,2025-12-01,60.0,8619.0,5507.0,3710.0,6706.0,7971.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | Tacoma,Toyota,Toyota,Tacoma,Toyota | Tacoma,Camiones ligeros,Pick Ups,31138,31138,2021-01-01,2025-12-01,60.0,5303.0,4420.0,3624.0,6998.0,10793.0,1.0,Completa (vende ene-21 y dic-25)
+Toyota | Tundra,Toyota,Toyota,Tundra,Toyota | Tundra,Camiones ligeros,Pick Ups,2681,0,2021-01-01,2025-12-01,56.0,182.0,372.0,447.0,943.0,737.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | Yaris Hatchback,Toyota,Toyota,Yaris Hatchback,Toyota | Yaris Hatchback,Automóviles,Subcompactos,9302,0,2021-01-01,2025-12-01,60.0,1380.0,1213.0,2383.0,2325.0,2001.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | Yaris Sedan,Toyota,Toyota,Yaris Sedan,Toyota | Yaris Sedan,Automóviles,Subcompactos,54703,0,2021-01-01,2025-12-01,59.0,9266.0,10415.0,11594.0,11791.0,11637.0,0.0,Completa (vende ene-21 y dic-25)
+Toyota | Yaris-R,Toyota,Toyota,Yaris-R,Toyota | Yaris-R,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Volkswagen | Amarok,Volkswagen,Volkswagen,Amarok,Volkswagen | Amarok,Camiones ligeros,Pick Ups,6581,0,2021-01-01,2025-12-01,60.0,738.0,845.0,1297.0,1686.0,2015.0,0.0,Completa (vende ene-21 y dic-25)
+Volkswagen | Beetle,Volkswagen,Volkswagen,Beetle,Volkswagen | Beetle,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Volkswagen | Beetle Cabrio,Volkswagen,Volkswagen,Beetle Cabrio,Volkswagen | Beetle Cabrio,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Volkswagen | Crafter,Volkswagen,Volkswagen,Crafter,Volkswagen | Crafter,Camiones ligeros,Pick Ups,10004,0,2021-01-01,2025-12-01,60.0,910.0,2884.0,1715.0,2009.0,2486.0,0.0,Completa (vende ene-21 y dic-25)
+Volkswagen | Crafter chasis,Volkswagen,Volkswagen,Crafter chasis,Volkswagen | Crafter chasis,Camiones ligeros,SUV's,896,0,2023-01-01,2025-12-01,32.0,0.0,0.0,648.0,215.0,33.0,0.0,Entra después de 2021
+Volkswagen | Cross Sport,Volkswagen,Volkswagen,Cross Sport,Volkswagen | Cross Sport,Camiones ligeros,SUV's,5639,0,2021-01-01,2024-12-01,47.0,625.0,793.0,1296.0,2925.0,0.0,0.0,Sale antes de 2025
+Volkswagen | Crossfox,Volkswagen,Volkswagen,Crossfox,Volkswagen | Crossfox,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Volkswagen | GTI,Volkswagen,Volkswagen,GTI,Volkswagen | GTI,Automóviles,Deportivos,2840,0,2023-11-01,2025-12-01,26.0,0.0,0.0,192.0,1246.0,1402.0,0.0,Entra después de 2021
+Volkswagen | Gol,Volkswagen,Volkswagen,Gol,Volkswagen | Gol,Automóviles,Subcompactos,712,0,2021-01-01,2021-09-01,9.0,712.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Volkswagen | Gol Sedan,Volkswagen,Volkswagen,Gol Sedan,Volkswagen | Gol Sedan,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Volkswagen | Golf,Volkswagen,Volkswagen,Golf,Volkswagen | Golf,Automóviles,Compactos,973,973,2021-01-01,2022-03-01,13.0,971.0,2.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+Volkswagen | Golf Variant-/Crossgolf,Volkswagen,Volkswagen,Golf Variant-/Crossgolf,Volkswagen | Golf Variant-/Crossgolf,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Volkswagen | ID.4,Volkswagen,Volkswagen,ID.4,Volkswagen | ID.4,Camiones ligeros,SUV's,74,0,2025-06-01,2025-12-01,7.0,0.0,0.0,0.0,0.0,74.0,0.0,Entra después de 2021
+Volkswagen | Jetta,Volkswagen,Volkswagen,Jetta,Volkswagen | Jetta,Automóviles,Compactos,1,1,2021-05-01,2021-05-01,1.0,1.0,0.0,0.0,0.0,0.0,1.0,Sale antes de 2025
+Volkswagen | Nivus,Volkswagen,Volkswagen,Nivus,Volkswagen | Nivus,Camiones ligeros,SUV's,13479,0,2021-12-01,2025-12-01,49.0,245.0,3203.0,5139.0,2596.0,2296.0,0.0,Presente 2021 y 2025 (meses parciales)
+Volkswagen | Nuevo Jetta,Volkswagen,Volkswagen,Nuevo Jetta,Volkswagen | Nuevo Jetta,Automóviles,Compactos,74079,74079,2021-01-01,2025-12-01,60.0,8773.0,8836.0,16344.0,19306.0,20820.0,1.0,Completa (vende ene-21 y dic-25)
+Volkswagen | Nuevo Jetta TDI,Volkswagen,Volkswagen,Nuevo Jetta TDI,Volkswagen | Nuevo Jetta TDI,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Volkswagen | Passat,Volkswagen,Volkswagen,Passat,Volkswagen | Passat,Automóviles,De Lujo,4,0,2021-04-01,2021-08-01,3.0,4.0,0.0,0.0,0.0,0.0,0.0,Sale antes de 2025
+Volkswagen | Polo 4 Ptas,Volkswagen,Volkswagen,Polo 4 Ptas,Volkswagen | Polo 4 Ptas,Automóviles,Subcompactos,26577,0,2021-01-01,2025-12-01,57.0,8853.0,3545.0,1916.0,6449.0,5814.0,0.0,Completa (vende ene-21 y dic-25)
+Volkswagen | Saveiro,Volkswagen,Volkswagen,Saveiro,Volkswagen | Saveiro,Camiones ligeros,Pick Ups,69244,0,2021-01-01,2025-12-01,60.0,9253.0,13858.0,16661.0,14624.0,14848.0,0.0,Completa (vende ene-21 y dic-25)
+Volkswagen | T-Cross,Volkswagen,Volkswagen,T-Cross,Volkswagen | T-Cross,Camiones ligeros,SUV's,19434,0,2021-01-01,2025-03-01,48.0,6690.0,7965.0,4058.0,718.0,3.0,0.0,Presente 2021 y 2025 (meses parciales)
+Volkswagen | Taigun,Volkswagen,Volkswagen,Taigun,Volkswagen | Taigun,Camiones ligeros,SUV's,35142,0,2023-02-01,2025-12-01,35.0,0.0,0.0,9776.0,14930.0,10436.0,0.0,Entra después de 2021
+Volkswagen | Taos,Volkswagen,Volkswagen,Taos,Volkswagen | Taos,Camiones ligeros,SUV's,76885,76885,2021-01-01,2025-12-01,60.0,9567.0,7031.0,18972.0,20126.0,21189.0,1.0,Completa (vende ene-21 y dic-25)
+Volkswagen | Teramont,Volkswagen,Volkswagen,Teramont,Volkswagen | Teramont,Camiones ligeros,SUV's,12810,0,2021-01-01,2025-12-01,59.0,1158.0,1137.0,1774.0,3248.0,5493.0,0.0,Completa (vende ene-21 y dic-25)
+Volkswagen | Tiguan,Volkswagen,Volkswagen,Tiguan,Volkswagen | Tiguan,Camiones ligeros,SUV's,66753,66753,2021-01-01,2025-12-01,60.0,9009.0,11582.0,12478.0,14265.0,19419.0,1.0,Completa (vende ene-21 y dic-25)
+Volkswagen | Touareg,Volkswagen,Volkswagen,Touareg,Volkswagen | Touareg,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Volkswagen | Transporter Carga,Volkswagen,Volkswagen,Transporter Carga,Volkswagen | Transporter Carga,Camiones ligeros,SUV's,7607,0,2021-01-01,2025-12-01,60.0,2197.0,1625.0,1319.0,1221.0,1245.0,0.0,Completa (vende ene-21 y dic-25)
+Volkswagen | Transporter Pasajeros,Volkswagen,Volkswagen,Transporter Pasajeros,Volkswagen | Transporter Pasajeros,Camiones ligeros,SUV's,2060,0,2021-01-01,2025-12-01,58.0,442.0,341.0,315.0,525.0,437.0,0.0,Completa (vende ene-21 y dic-25)
+Volkswagen | UP!,Volkswagen,Volkswagen,UP!,Volkswagen | UP!,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Volkswagen | Vento,Volkswagen,Volkswagen,Vento,VW Vento → Virtus,Automóviles,Subcompactos,43712,0,2021-01-01,2023-08-01,29.0,29380.0,14321.0,11.0,0.0,0.0,0.0,Sale antes de 2025
+Volkswagen | Virtus,Volkswagen,Volkswagen,Virtus,VW Vento → Virtus,Automóviles,Subcompactos,90600,0,2021-01-01,2025-12-01,60.0,8552.0,7255.0,18808.0,30945.0,25040.0,0.0,Completa (vende ene-21 y dic-25)
+Volkswagen | Volkswagen Caddy,Volkswagen,Volkswagen,Volkswagen Caddy,Volkswagen | Volkswagen Caddy,Camiones ligeros,Pick Ups,4649,0,2021-01-01,2025-12-01,59.0,356.0,718.0,1027.0,1120.0,1428.0,0.0,Completa (vende ene-21 y dic-25)
+Volkswagen | Volkswagen Tera,Volkswagen,Volkswagen,Volkswagen Tera,Volkswagen | Volkswagen Tera,Automóviles,Subcompactos,3297,0,2025-08-01,2025-12-01,5.0,0.0,0.0,0.0,0.0,3297.0,0.0,Entra después de 2021
+Volkswagen | e-Crafter,Volkswagen,Volkswagen,e-Crafter,Volkswagen | e-Crafter,Camiones ligeros,SUV's,451,0,2023-01-01,2025-12-01,23.0,0.0,0.0,229.0,27.0,195.0,0.0,Entra después de 2021
+Volvo | C40,Volvo,Volvo,C40,Volvo | C40,Automóviles,De Lujo,1169,0,2022-02-01,2025-12-01,46.0,0.0,112.0,402.0,347.0,308.0,0.0,Entra después de 2021
+Volvo | EX30,Volvo,Volvo,EX30,Volvo | EX30,Camiones ligeros,SUV's,7091,0,2024-04-01,2025-12-01,21.0,0.0,0.0,0.0,3920.0,3171.0,0.0,Entra después de 2021
+Volvo | EX90,Volvo,Volvo,EX90,Volvo | EX90,Camiones ligeros,SUV's,76,0,2025-03-01,2025-12-01,8.0,0.0,0.0,0.0,0.0,76.0,0.0,Entra después de 2021
+Volvo | S 60 1.6,Volvo,Volvo,S 60 1.6,Volvo | S 60 1.6,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Volvo | S60 III,Volvo,Volvo,S60 III,Volvo | S60 III,Automóviles,De Lujo,708,0,2021-01-01,2023-10-01,34.0,167.0,230.0,311.0,0.0,0.0,0.0,Sale antes de 2025
+Volvo | XC40,Volvo,Volvo,XC40,Volvo | XC40,Automóviles,De Lujo,8662,0,2021-01-01,2025-12-01,60.0,1499.0,2453.0,2860.0,1224.0,626.0,0.0,Completa (vende ene-21 y dic-25)
+Volvo | XC60,Volvo,Volvo,XC60,Volvo | XC60,No Especificado,No Especificado,0,0,,,,0.0,0.0,0.0,0.0,0.0,,Sin ventas
+Volvo | XC60 II,Volvo,Volvo,XC60 II,Volvo | XC60 II,Camiones ligeros,SUV's,5040,0,2021-01-01,2025-12-01,60.0,1014.0,672.0,1076.0,1049.0,1229.0,0.0,Completa (vende ene-21 y dic-25)
+Volvo | XC90 II,Volvo,Volvo,XC90 II,Volvo | XC90 II,Camiones ligeros,SUV's,2986,0,2021-01-01,2025-12-01,60.0,663.0,576.0,677.0,565.0,505.0,0.0,Completa (vende ene-21 y dic-25)

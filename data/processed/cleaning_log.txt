@@ -1,0 +1,100 @@
+Loaded raiavl_venta_mensual_tr_cifra_2021.csv: 5,385 rows
+Loaded raiavl_venta_mensual_tr_cifra_2022.csv: 5,395 rows
+Loaded raiavl_venta_mensual_tr_cifra_2023.csv: 5,768 rows
+Loaded raiavl_venta_mensual_tr_cifra_2024.csv: 6,635 rows
+Loaded raiavl_venta_mensual_tr_cifra_2025.csv: 7,365 rows
+Joined 2021-2025: 30,548 rows x 12 cols
+
+== STRUCTURAL CHECKS ==
+Missing values per column: {'PROD_EST': 0, 'COBERTURA': 0, 'ANIO': 0, 'ID_MES': 0, 'MARCA': 0, 'MODELO': 0, 'TIPO': 0, 'SEGMENTO': 0, 'ORIGEN': 0, 'ID_PAIS_ORIGEN': 0, 'UNI_VEH': 0, 'ESTATUS': 0}
+PROD_EST values: ['Registro Administrativo de la Industria Automotriz de Vehículos Ligeros. Venta de vehículos']  -> records are SALES (Venta), not production, despite the dictionary's PRODUCTO label.
+COBERTURA: ['Nacional']
+Months per year: {2021: 12, 2022: 12, 2023: 12, 2024: 12, 2025: 12}
+ESTATUS x year:
+ESTATUS  Cifras Definitivas  Cifras Revisadas
+ANIO                                         
+2021                   5385                 0
+2022                   5395                 0
+2023                   4762              1006
+2024                      0              6635
+2025                      0              7365
+Each record carries exactly one ESTATUS; there are no parallel vintages of the same observation, so no version selection is needed. No 'Cifras Preliminares' in 2021-2025 (vintage: revised to Oct-2026, published 2026-11-09).
+Exact duplicate rows: 0
+Rows that look like subtotals/totals ('total','otros'): 0 -> data are model-level only.
+
+== UNI_VEH ==
+Negative values: 6 rows, sum -55 units
+ ANIO ID_MES          MARCA    MODELO    ORIGEN  UNI_VEH
+ 2021     10 General Motors      Bolt IMPORTADO       -1
+ 2022     09       Chrysler   Charger IMPORTADO       -9
+ 2022     09       Chrysler RAM 1500-  NACIONAL       -2
+ 2024     06  Mercedes Benz       EQS IMPORTADO       -1
+ 2025     09       Chrysler   Charger IMPORTADO      -36
+ 2025     10       Chrysler   Durango IMPORTADO       -6
+Decision: KEEP. Negatives are company-reported net adjustments (returns/cancellations). Dropping them would overstate sales; total effect is -55 units over 5 years (<0.001%).
+Zero-unit rows: 8,057 (placeholder rows for inactive origin/model combinations). Kept; they do not affect sums. Excluded when counting 'active' models.
+
+== NAME HARMONIZATION ==
+Raw brand-model names: 760; after harmonization: 735
+Merged spellings (trailing '-'/'*', double spaces, case, 'Q 3'->'Q3'). The '-' suffix is INEGI's way of listing the same model from a second origin (e.g. 'Forte-' NACIONAL vs 'Forte' IMPORTADO), so merging is required to get the model's true total:
+   Audi | A1  <=  ['A1*', 'A1-', 'A1']
+   Audi | A3  <=  ['A3-', 'A3']
+   Audi | Q 3  <=  ['Q 3', 'Q3']
+   Audi | Q7  <=  ['Q7-', 'Q7']
+   BMW | Serie 2  <=  ['Serie 2', 'Serie 2-']
+   BMW | Serie 3  <=  ['Serie 3', 'Serie 3-']
+   Chrysler | Jeep Compass  <=  ['Jeep Compass', 'Jeep Compass-']
+   Fiat | Fiat 500  <=  ['Fiat 500', 'Fiat 500-']
+   General Motors | Aveo  <=  ['Aveo', 'Aveo-']
+   General Motors | Cheyenne Doble Cabina  <=  ['Cheyenne  Doble Cabina', 'Cheyenne Doble Cabina']
+   General Motors | Cruze 4 PTAS  <=  ['Cruze 4 PTAS-', 'Cruze 4 Ptas']
+   General Motors | Equinox SUV  <=  ['Equinox SUV-', 'Equinox Suv']
+   General Motors | Silverado 1500 Cabina Regular  <=  ['Silverado 1500 Cabina Regular', 'Silverado 1500 Cabina Regular-']
+   General Motors | Silverado 2500 Cabina Regular  <=  ['Silverado 2500 Cabina Regular', 'Silverado 2500 Cabina Regular-']
+   General Motors | Sonic 5 PTS  <=  ['Sonic 5 PTS', 'Sonic 5 PTS-']
+   General Motors | Terrain SUV  <=  ['Terrain SUV-', 'Terrain Suv']
+   Honda | Accord  <=  ['Accord-', 'Accord']
+   KIA | Forte  <=  ['Forte-', 'Forte']
+   KIA | KIA Río Sedan  <=  ['KIA Río Sedan-', 'KIA Río Sedan']
+   KIA | Kia Río Hatchback  <=  ['Kia Río Hatchback-', 'KIA Río Hatchback']
+   KIA | Seltos  <=  ['Seltos', 'Seltos-']
+   Mazda | Mazda 3 Sedán  <=  ['Mazda 3 Sedán', 'Mazda 3 Sedán-']
+   Toyota | Tacoma  <=  ['Tacoma', 'Tacoma-']
+   Volkswagen | Golf  <=  ['Golf', 'Golf-']
+NOT merged (deliberately): genuinely different body styles/versions reported separately by the brand (e.g. GM 'Aveo' vs 'Aveo HB', Silverado by cab type, 'Attitude' vs 'Nuevo Attitude'). MARCA + MODELO is the identifier; the same model name is never assumed unique across brands.
+Lineage (LINEA) added for nameplate replacements verified in the monthly data: KIA Río→K3 (switch Q1-2024), Forte→K4 (Q4-2024/Q1-2025), VW Vento→Virtus (2022-23). Rankings use the reported model; declines of replaced nameplates are labelled 'replaced', not 'lost demand'.
+Group column GRUPO added: Stellantis = Chrysler (incl. Jeep, Dodge, RAM models) + Fiat + Peugeot + Alfa Romeo; Chery = Chirey + Omoda + JETOUR. Brand-level analysis uses MARCA as reported.
+
+Duplicate natural keys: 88 rows (['Silverado Cabina Regular']). Max non-zero rows per key: 1 -> one of each pair is always 0, so summing cannot double count.
+Models with >1 SEGMENTO over 2021-2025: 1; with >1 TIPO: 1
+   Audi | Q 3: {('De Lujo', 'Automóviles'): 370, ("SUV's", 'Camiones ligeros'): 4850}
+Decision: each model gets its MOST RECENT reported SEGMENTO/TIPO for all months, so a model is compared within one segment over time (affects 370 units of Audi Q3 in 2021). Models that never sold keep 'No Especificado' and are excluded from analysis.
+'No Especificado' rows: SEGMENTO 3924, TIPO 3924 (listed in dictionary, absent in 2021-2025).
+Note: INEGI classifies some vehicles counter-intuitively (e.g. Cadillac Escalade ESV as 'Minivans'). Segments are used as reported, not reclassified.
+
+ORIGEN vs ID_PAIS_ORIGEN: NACIONAL always has ID_PAIS_ORIGEN=1 (Mexico); IMPORTADO never does. ID_PAIS_ORIGEN is NOT used (dictionary defines it as export destination).
+
+Model catalog: 735 brand-models; coverage classes:
+COBERTURA
+Completa (vende ene-21 y dic-25)          229
+Entra después de 2021                     220
+Sale antes de 2025                        113
+Sin ventas                                102
+Presente 2021 y 2025 (meses parciales)     71
+Name: count, dtype: int64
+
+== RECONCILIATION WITH INEGI PUBLISHED TOTALS ==
+2021: dataset 1,014,735
+2022: dataset 1,094,728
+2023: dataset 1,363,714 | published 1,363,714 (INEGI Dec-2024 bulletin, revised) | diff +0 | GAC in dataset 0
+2024: dataset 1,508,205 | published 1,504,322 (INEGI Dec-2025 bulletin (as reported in press)) | diff +3,883 | GAC in dataset 3,883
+2025: dataset 1,532,448 | published 1,524,638 (INEGI Dec-2025 bulletin, preliminary) | diff +7,810 | GAC in dataset 7,813
+2024-2025 gaps ~= GAC units: GAC joined the registry later with history back to Jan-2024 (panel change, not market change).
+
+Context totals 2016-2020 (market level only, for the pre-pandemic benchmark):
+ ANIO  UNI_VEH
+ 2016  1607165
+ 2017  1534943
+ 2018  1427086
+ 2019  1317931
+ 2020   950063
